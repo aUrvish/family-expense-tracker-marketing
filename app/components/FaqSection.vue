@@ -89,7 +89,19 @@ const faqs = [
   },
   {
     question: 'Which payment modes can I track?',
-    answer: 'You can tag every expense with UPI, Cash, Credit Card, Debit Card, or Bank Transfer so you always know how money was spent.'
+    answer: 'UPI, Cash, Credit Card, Debit Card and Bank Transfer.'
+  },
+  {
+    question: 'Can I track income as well as expenses?',
+    answer: 'Yes. Add income the same way as an expense, with a category, date and note. Filter the ledger by Income or Expense.'
+  },
+  {
+    question: 'Can I filter my entries by member or date?',
+    answer: 'Yes. In Ledger, filter by type, who can see it, a month or date range, category and who added it.'
+  },
+  {
+    question: 'Can I switch between families?',
+    answer: 'Yes. Add a family or join one with an invite code, then tap a family in Manage to switch.'
   },
   {
     question: 'Is there a web version?',

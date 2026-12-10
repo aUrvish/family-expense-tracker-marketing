@@ -26,7 +26,10 @@
               Household &amp; personal tracking
             </h3>
             <p class="mt-2.5 text-sm leading-relaxed text-white/80">
-              Log every expense with a category, payment mode and date in seconds. Share it with your household ledger so everyone stays aligned, or mark personal entries private with one tap—only you can see them, while shared totals update automatically.
+              Log every expense and income entry with a category, date, and payment mode—including UPI, Cash, Credit Card, Debit Card, and Bank Transfer—in seconds. Share it with your household ledger so everyone stays aligned, or mark personal entries private with one tap.
+            </p>
+            <p class="mt-2 text-sm leading-relaxed text-white/80">
+              Personal entries are hidden from your family and left out of household totals.
             </p>
 
             <!-- Mini In-Card Preview -->
@@ -139,6 +142,9 @@
                 <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
                   Rent, school fees, maid salaries, and utility bills repeat automatically on a daily, weekly, monthly, or yearly schedule until you pause or stop them.
                 </p>
+                <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+                  Repeat daily, weekly, monthly or yearly, with a start and end date. The app shows 'Repeats every month on the 9th.'
+                </p>
               </div>
             </div>
 
@@ -182,7 +188,7 @@
             </div>
             <h3 class="text-base font-bold text-ink">Alerts</h3>
             <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Get instant notifications whenever a family member logs a new expense or when any household category approaches its monthly budget limit.
+              Family spend alerts tell you when anyone logs an expense. Budget alerts tell you when a category nears its limit. Turn each on or off.
             </p>
           </div>
           <div class="mt-4 rounded-xl bg-cream px-3 py-2 text-[11px] font-medium text-ink">
@@ -227,6 +233,9 @@
             <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
               Invite parents, partners, or roommates with simple roles, and switch effortlessly between multiple families, homes, or small organizations.
             </p>
+            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+              Join another family with an invite code and switch between families in one tap.
+            </p>
           </div>
           <div class="mt-4 flex items-center justify-between border-t border-black/5 pt-3">
             <div class="flex -space-x-2">
@@ -238,11 +247,87 @@
             <span class="text-[11px] font-semibold text-forest">Sharma Parivar</span>
           </div>
         </article>
+
+        <!-- Reports -->
+        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
+          <div>
+            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18" />
+                <path d="M18 17V9" />
+                <path d="M13 17V5" />
+                <path d="M8 17v-3" />
+              </svg>
+            </div>
+            <h3 class="text-base font-bold text-ink">Reports</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+              See your month by week and by category, with amounts and percentages. Switch between Household and Personal.
+            </p>
+          </div>
+          <div class="mt-4 space-y-2 border-t border-black/5 pt-3.5">
+            <div class="flex items-center justify-between text-[11px] font-semibold">
+              <span class="text-ink">Groceries</span>
+              <span class="text-forest">₹6,200 · 42%</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] font-semibold">
+              <span class="text-ink">Utilities</span>
+              <span class="text-ink-muted">₹2,850 · 19%</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spend by Member -->
+        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
+          <div>
+            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="text-base font-bold text-ink">Spend by member</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+              See how much each family member spent this month, without asking.
+            </p>
+          </div>
+          <div class="mt-4 space-y-2 border-t border-black/5 pt-3.5">
+            <div class="flex items-center justify-between text-[11px] font-semibold">
+              <span class="text-ink">Aarav</span>
+              <span class="text-forest">₹8,400</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] font-semibold">
+              <span class="text-ink">Meera</span>
+              <span class="text-ink-muted">₹5,250</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ledger and Filters -->
+        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
+          <div>
+            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+              </svg>
+            </div>
+            <h3 class="text-base font-bold text-ink">Ledger and filters</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+              Search every entry. Filter by expense or income, household or personal, month or date range, category and who added it.
+            </p>
+          </div>
+          <div class="mt-4 flex flex-wrap gap-1.5 border-t border-black/5 pt-3.5">
+            <span class="rounded-full bg-sage-light px-2.5 py-1 text-[11px] font-semibold text-forest">Expense / Income</span>
+            <span class="rounded-full bg-cream px-2.5 py-1 text-[11px] font-semibold text-ink">Date range</span>
+            <span class="rounded-full bg-cream px-2.5 py-1 text-[11px] font-semibold text-ink">Member</span>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-const featuredTags = ['Categories', 'UPI & cash', 'Ledger', 'Reports']
+const featuredTags = ['Categories', 'Income', 'UPI & cash', 'Ledger', 'Reports']
 </script>

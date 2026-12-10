@@ -72,11 +72,12 @@
                   <circle cx="19" cy="21" r="1" />
                   <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
                 </svg>
-                <!-- Medical -->
-                <svg v-else-if="pill.icon === 'medical'" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                <!-- Income & Expense -->
+                <svg v-else-if="pill.icon === 'income-expense'" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m7 15 5 5 5-5" />
+                  <path d="m7 9 5-5 5 5" />
                 </svg>
-                <!-- UPI & Cash -->
+                <!-- UPI, Cash & Cards -->
                 <svg v-else-if="pill.icon === 'upi'" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect width="20" height="14" x="2" y="5" rx="2" />
                   <line x1="2" x2="22" y1="10" y2="10" />
@@ -184,8 +185,8 @@ const categoryPills = [
   { label: 'Bills', icon: 'bills', border: 'border-[#CFE7DD]', iconBg: 'bg-[#E8F4EF] text-[#1D5441]' },
   { label: 'Food', icon: 'food', border: 'border-[#F4DEC9]', iconBg: 'bg-[#FDF1E7] text-[#9A5B25]' },
   { label: 'Grocery', icon: 'grocery', border: 'border-[#CBE6DA]', iconBg: 'bg-[#E3F3EC] text-[#17573F]' },
-  { label: 'Medical', icon: 'medical', border: 'border-[#F5D2D5]', iconBg: 'bg-[#FCEEEF] text-[#9B3640]' },
-  { label: 'UPI & Cash', icon: 'upi', border: 'border-black/8', iconBg: 'bg-sage-light text-forest' },
+  { label: 'Income & Expense', icon: 'income-expense', border: 'border-[#F5D2D5]', iconBg: 'bg-[#FCEEEF] text-[#9B3640]' },
+  { label: 'UPI, Cash & Cards', icon: 'upi', border: 'border-black/8', iconBg: 'bg-sage-light text-forest' },
   { label: 'Monthly Budgets', icon: 'budgets', border: 'border-black/8', iconBg: 'bg-sage-light text-forest' }
 ]
 </script>
