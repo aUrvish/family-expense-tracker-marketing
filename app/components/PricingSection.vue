@@ -113,7 +113,8 @@
             </ul>
           </div>
 
-          <div class="mt-7">
+          <!-- TODO: Re-enable the Google Play download button when the app is ready. -->
+          <!-- <div class="mt-7">
             <a
               href="#"
               class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-forest px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-forest-hover sm:text-sm"
@@ -123,7 +124,7 @@
               </svg>
               <span>Get it on Google Play</span>
             </a>
-          </div>
+          </div> -->
         </article>
       </div>
     </div>

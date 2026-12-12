@@ -1,38 +1,10 @@
 <template>
   <main class="py-12 sm:py-16">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <NuxtLink to="/" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:underline">
-          ← Back to Home
-        </NuxtLink>
-        <NuxtLink to="/terms-and-conditions" class="text-sm font-semibold text-forest hover:underline">
-          Terms of Service →
-        </NuxtLink>
-      </div>
-
-      <article class="mt-6 rounded-2xl border border-black/6 bg-white p-7 shadow-2xs sm:p-10">
-        <p class="text-xs font-semibold uppercase tracking-wider text-forest">Legal</p>
+      <article class="rounded-2xl border border-black/6 bg-white p-7 shadow-2xs sm:p-10">
         <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
           Privacy Policy
         </h1>
-
-        <dl class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl border border-black/6 bg-cream/60 px-4 py-3 text-xs text-ink-muted">
-          <div class="flex items-center gap-1.5">
-            <dt class="font-semibold text-ink">App:</dt>
-            <dd>
-              Kapih Expense Tracker
-              <code class="ml-1 rounded bg-white px-1.5 py-0.5 font-mono text-[11px] text-ink ring-1 ring-black/6">com.aj.expenses</code>
-            </dd>
-          </div>
-          <div class="flex items-center gap-1.5">
-            <dt class="font-semibold text-ink">Developer:</dt>
-            <dd>Ashish Mandaliya</dd>
-          </div>
-          <div class="flex items-center gap-1.5">
-            <dt class="font-semibold text-ink">Last updated:</dt>
-            <dd>December 10, 2026</dd>
-          </div>
-        </dl>
 
         <p class="mt-6 text-sm leading-relaxed text-ink-muted">
           Your privacy matters to us. This policy explains, in simple words, what information Kapih Expense Tracker collects, why we collect it, and what choices you have.
@@ -41,36 +13,7 @@
         <div class="mt-8 divide-y divide-black/6 text-sm leading-relaxed text-ink-muted">
           <!-- Section 1 -->
           <section class="pb-7">
-            <h2 class="text-base font-bold text-ink">1. Summary</h2>
-            <div class="mt-3 rounded-xl border border-sage bg-sage-light/60 p-4 sm:p-5">
-              <ul class="space-y-2">
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
-                  <span>We collect only what is needed to run the app: your account details, the expenses you enter, and basic app diagnostics.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
-                  <span>We <strong class="text-ink">do not</strong> sell your data.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
-                  <span>We <strong class="text-ink">do not</strong> show ads or use advertising trackers.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
-                  <span>Your <strong class="text-ink">Personal</strong> entries stay private. Only <strong class="text-ink">Shared</strong> entries are visible to your family group.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
-                  <span>You can ask us to delete your account and data at any time.</span>
-                </li>
-              </ul>
-            </div>
-          </section>
-
-          <!-- Section 2 -->
-          <section class="py-7">
-            <h2 class="text-base font-bold text-ink">2. Information We Collect</h2>
+            <h2 class="text-base font-bold text-ink">1. Information We Collect</h2>
 
             <div class="mt-4 space-y-5">
               <div>
@@ -155,9 +98,9 @@
             </div>
           </section>
 
-          <!-- Section 3 -->
+          <!-- Section 2 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">3. How We Use Your Information</h2>
+            <h2 class="text-base font-bold text-ink">2. How We Use Your Information</h2>
             <p class="mt-2">We use your information to:</p>
             <ul class="mt-2.5 space-y-1.5">
               <li class="flex items-start gap-2.5">
@@ -187,9 +130,9 @@
             </ul>
           </section>
 
-          <!-- Section 4 -->
+          <!-- Section 3 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">4. External Services We Use</h2>
+            <h2 class="text-base font-bold text-ink">3. External Services We Use</h2>
             <p class="mt-2">
               We rely on trusted external services to run the app. These are third-party services, not part of the app itself.
             </p>
@@ -254,9 +197,9 @@
             </p>
           </section>
 
-          <!-- Section 5 -->
+          <!-- Section 4 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">5. Family Sharing and Visibility</h2>
+            <h2 class="text-base font-bold text-ink">4. Family Sharing and Visibility</h2>
             <ul class="mt-2.5 space-y-2">
               <li class="flex items-start gap-2.5">
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
@@ -274,9 +217,9 @@
             <p class="mt-3">Please share your invite code only with people you trust.</p>
           </section>
 
-          <!-- Section 6 -->
+          <!-- Section 5 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">6. Android Permissions</h2>
+            <h2 class="text-base font-bold text-ink">5. Android Permissions</h2>
             <div class="mt-4 overflow-x-auto rounded-xl border border-black/8">
               <table class="min-w-full divide-y divide-black/8 text-left text-sm">
                 <thead class="bg-sage-light/70 text-xs font-bold uppercase tracking-wider text-ink">
@@ -309,9 +252,9 @@
             </p>
           </section>
 
-          <!-- Section 7 -->
+          <!-- Section 6 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">7. Your Choices and Controls</h2>
+            <h2 class="text-base font-bold text-ink">6. Your Choices and Controls</h2>
             <ul class="mt-2.5 space-y-2">
               <li class="flex items-start gap-2.5">
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
@@ -336,9 +279,9 @@
             </ul>
           </section>
 
-          <!-- Section 8 -->
+          <!-- Section 7 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">8. Data Retention and Account Deletion</h2>
+            <h2 class="text-base font-bold text-ink">7. Data Retention and Account Deletion</h2>
             <ul class="mt-2.5 space-y-2">
               <li class="flex items-start gap-2.5">
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
@@ -351,9 +294,7 @@
               <li class="flex items-start gap-2.5">
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
                 <span>
-                  <strong class="text-ink">To delete your account:</strong> Email us at the address in
-                  <a href="#contact-us" class="font-semibold text-forest underline decoration-forest/30 underline-offset-4 hover:text-forest-hover">Section 12 (Contact Us)</a>
-                  from your registered email. After we verify your request, your account, profile, and personal financial records will be permanently deleted or anonymized, usually within <strong class="text-ink">30 days</strong>.
+                  <strong class="text-ink">To delete your account:</strong> Email us from your registered email. After we verify your request, your account, profile, and personal financial records will be permanently deleted or anonymized, usually within <strong class="text-ink">30 days</strong>.
                 </span>
               </li>
               <li class="flex items-start gap-2.5">
@@ -363,9 +304,9 @@
             </ul>
           </section>
 
-          <!-- Section 9 -->
+          <!-- Section 8 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">9. How We Protect Your Data</h2>
+            <h2 class="text-base font-bold text-ink">8. How We Protect Your Data</h2>
             <ul class="mt-2.5 space-y-2">
               <li class="flex items-start gap-2.5">
                 <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-forest" aria-hidden="true" />
@@ -385,43 +326,22 @@
             </p>
           </section>
 
-          <!-- Section 10 -->
+          <!-- Section 9 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">10. Children's Privacy</h2>
+            <h2 class="text-base font-bold text-ink">9. Children's Privacy</h2>
             <p class="mt-2">
               Kapih Expense Tracker is meant for general audiences and is <strong class="text-ink">not directed to children under 13</strong> (or the minimum age of digital consent in your country, such as 16 in the EEA). We do not knowingly collect information from children. If you believe a child has given us personal data, please contact us and we will delete it promptly.
             </p>
           </section>
 
-          <!-- Section 11 -->
+          <!-- Section 10 -->
           <section class="py-7">
-            <h2 class="text-base font-bold text-ink">11. Changes to This Policy</h2>
+            <h2 class="text-base font-bold text-ink">10. Changes to This Policy</h2>
             <p class="mt-2">
               We may update this policy when the app, our services, or the law changes. The "Last updated" date at the top will always show the latest version. By continuing to use the app after an update, you accept the updated policy.
             </p>
           </section>
 
-          <!-- Section 12 -->
-          <section id="contact-us" class="pt-7">
-            <h2 class="text-base font-bold text-ink">12. Contact Us</h2>
-            <p class="mt-2">For questions, privacy concerns, or data deletion requests:</p>
-            <div class="mt-3 rounded-xl border border-black/6 bg-cream/60 p-4 text-sm">
-              <ul class="space-y-1.5">
-                <li>
-                  <strong class="text-ink">App:</strong> Kapih Expense Tracker
-                  <code class="ml-1 rounded bg-white px-1.5 py-0.5 font-mono text-xs text-ink ring-1 ring-black/6">com.aj.expenses</code>
-                </li>
-                <li><strong class="text-ink">Developer:</strong> Ashish Mandaliya</li>
-                <li>
-                  <strong class="text-ink">Email:</strong>
-                  <a
-                    href="mailto:ajmandaliya290@gmail.com"
-                    class="ml-1 font-semibold text-forest underline decoration-forest/30 underline-offset-4 hover:text-forest-hover"
-                  >ajmandaliya290@gmail.com</a>
-                </li>
-              </ul>
-            </div>
-          </section>
         </div>
       </article>
     </div>

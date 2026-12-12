@@ -1,38 +1,10 @@
 <template>
   <main class="py-12 sm:py-16">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <NuxtLink to="/" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:underline">
-          ← Back to Home
-        </NuxtLink>
-        <NuxtLink to="/privacy-policy" class="text-sm font-semibold text-forest hover:underline">
-          Privacy Policy →
-        </NuxtLink>
-      </div>
-
-      <article class="mt-6 rounded-2xl border border-black/6 bg-white p-7 shadow-2xs sm:p-10">
-        <p class="text-xs font-semibold uppercase tracking-wider text-forest">Legal</p>
+      <article class="rounded-2xl border border-black/6 bg-white p-7 shadow-2xs sm:p-10">
         <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
           Terms of Service
         </h1>
-
-        <dl class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl border border-black/6 bg-cream/60 px-4 py-3 text-xs text-ink-muted">
-          <div class="flex items-center gap-1.5">
-            <dt class="font-semibold text-ink">App:</dt>
-            <dd>
-              Kapih Expense Tracker
-              <code class="ml-1 rounded bg-white px-1.5 py-0.5 font-mono text-[11px] text-ink ring-1 ring-black/6">com.aj.expenses</code>
-            </dd>
-          </div>
-          <div class="flex items-center gap-1.5">
-            <dt class="font-semibold text-ink">Developer:</dt>
-            <dd>Ashish Mandaliya</dd>
-          </div>
-          <div class="flex items-center gap-1.5">
-            <dt class="font-semibold text-ink">Last updated:</dt>
-            <dd>December 10, 2026</dd>
-          </div>
-        </dl>
 
         <div class="mt-8 divide-y divide-black/6 text-sm leading-relaxed text-ink-muted">
           <!-- Section 1 -->
@@ -209,27 +181,6 @@
             </p>
           </section>
 
-          <!-- Section 13 -->
-          <section class="pt-7">
-            <h2 class="text-base font-bold text-ink">13. Contact Us</h2>
-            <p class="mt-2">For questions or support about these Terms:</p>
-            <div class="mt-3 rounded-xl border border-black/6 bg-cream/60 p-4 text-sm">
-              <ul class="space-y-1.5">
-                <li>
-                  <strong class="text-ink">App:</strong> Kapih Expense Tracker
-                  <code class="ml-1 rounded bg-white px-1.5 py-0.5 font-mono text-xs text-ink ring-1 ring-black/6">com.aj.expenses</code>
-                </li>
-                <li><strong class="text-ink">Developer:</strong> Ashish Mandaliya</li>
-                <li>
-                  <strong class="text-ink">Email:</strong>
-                  <a
-                    href="mailto:ajmandaliya290@gmail.com"
-                    class="ml-1 font-semibold text-forest underline decoration-forest/30 underline-offset-4 hover:text-forest-hover"
-                  >ajmandaliya290@gmail.com</a>
-                </li>
-              </ul>
-            </div>
-          </section>
         </div>
       </article>
     </div>

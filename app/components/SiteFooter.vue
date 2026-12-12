@@ -23,7 +23,8 @@
             </a>
           </div>
 
-          <div class="mt-5">
+          <!-- TODO: Re-enable the Google Play download button when the app is ready. -->
+          <!-- <div class="mt-5">
             <NuxtLink
               to="/#pricing"
               class="inline-flex items-center justify-center gap-2 rounded-full bg-forest px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-forest-hover sm:text-sm"
@@ -33,7 +34,7 @@
               </svg>
               <span>Get it on Google Play</span>
             </NuxtLink>
-          </div>
+          </div> -->
         </div>
 
         <!-- Product Links -->
@@ -43,8 +44,9 @@
             <li><NuxtLink to="/" class="transition-colors hover:text-ink">Home</NuxtLink></li>
             <li><NuxtLink to="/features" class="transition-colors hover:text-ink">Features</NuxtLink></li>
             <li><NuxtLink to="/#pricing" class="transition-colors hover:text-ink">Pricing</NuxtLink></li>
-            <li><NuxtLink to="/docs" class="transition-colors hover:text-ink">Docs</NuxtLink></li>
-            <li><NuxtLink to="/blog" class="transition-colors hover:text-ink">Blog</NuxtLink></li>
+            <!-- TODO: Re-enable Docs and Blog links when those pages are ready. -->
+            <!-- <li><NuxtLink to="/docs" class="transition-colors hover:text-ink">Docs</NuxtLink></li> -->
+            <!-- <li><NuxtLink to="/blog" class="transition-colors hover:text-ink">Blog</NuxtLink></li> -->
           </ul>
         </div>
 
@@ -62,11 +64,12 @@
                 Terms &amp; Conditions
               </NuxtLink>
             </li>
-            <li>
+            <!-- TODO: Re-enable the GDPR link when the compliance page is ready. -->
+            <!-- <li>
               <NuxtLink to="/gdpr" class="transition-colors hover:text-ink">
                 GDPR Compliance
               </NuxtLink>
-            </li>
+            </li> -->
           </ul>
         </div>
       </div>

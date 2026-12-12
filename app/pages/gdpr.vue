@@ -10,8 +10,6 @@
         <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
           GDPR Compliance
         </h1>
-        <p class="mt-2 text-xs text-ink-muted">Last updated: December 2026</p>
-
         <div class="mt-8 space-y-6 text-sm leading-relaxed text-ink-muted">
           <section>
             <h2 class="text-base font-bold text-ink">1. Your rights under GDPR</h2>

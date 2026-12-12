@@ -21,15 +21,18 @@
 
       <!-- CTA + Mobile Menu Toggle -->
       <div class="flex items-center gap-3">
-        <NuxtLink
-          to="/#pricing"
-          class="inline-flex items-center justify-center gap-2 rounded-full bg-forest px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-forest-hover sm:px-5 sm:py-2.5 sm:text-sm"
-        >
-          <svg class="h-3.5 w-3.5 sm:h-4 sm:w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
-          </svg>
-          <span>Get it on Google Play</span>
-        </NuxtLink>
+        <!-- TODO: Re-enable the Google Play download button when the app is ready. -->
+        <!--
+          <NuxtLink
+            to="/#pricing"
+            class="inline-flex items-center justify-center gap-2 rounded-full bg-forest px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-forest-hover sm:px-5 sm:py-2.5 sm:text-sm"
+          >
+            <svg class="h-3.5 w-3.5 sm:h-4 sm:w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
+            </svg>
+            <span>Get it on Google Play</span>
+          </NuxtLink>
+        -->
 
         <button
           type="button"
@@ -77,8 +80,9 @@ const mobileMenuOpen = ref(false)
 const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'Features', href: '/features' },
-  { label: 'Pricing', href: '/#pricing' },
-  { label: 'Docs', href: '/docs' },
-  { label: 'Blog', href: '/blog' }
+  { label: 'Pricing', href: '/#pricing' }
+  // TODO: Re-enable Docs and Blog navigation links when those pages are ready.
+  // { label: 'Docs', href: '/docs' },
+  // { label: 'Blog', href: '/blog' }
 ]
 </script>

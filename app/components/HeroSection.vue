@@ -19,7 +19,8 @@
 
         <!-- CTA Buttons -->
         <div class="mt-7 flex flex-wrap items-center gap-3.5">
-          <a
+          <!-- TODO: Re-enable the Google Play download button when the app is ready. -->
+          <!-- <a
             href="#pricing"
             class="inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-forest-hover"
           >
@@ -27,7 +28,7 @@
               <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
             </svg>
             <span>Get it on Google Play</span>
-          </a>
+          </a> -->
 
           <NuxtLink
             to="/features"

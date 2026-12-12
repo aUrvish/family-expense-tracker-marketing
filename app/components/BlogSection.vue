@@ -11,12 +11,13 @@
             Practical guides on calm household budgeting, splitting bills, and family money habits.
           </p>
         </div>
-        <NuxtLink
+        <!-- TODO: Re-enable the Blog link when the blog is ready. -->
+        <!-- <NuxtLink
           to="/blog"
           class="inline-flex items-center justify-center rounded-full bg-forest px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-forest-hover sm:px-5 sm:py-2.5"
         >
           View all posts
-        </NuxtLink>
+        </NuxtLink> -->
       </div>
 
       <!-- Blog Cards -->
