@@ -1,333 +1,266 @@
 <template>
-  <section id="features" class="py-12 sm:py-16">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+  <section
+    id="features"
+    class="bg-[#F3F3F0] font-['Inter',system-ui,sans-serif] leading-[normal] text-[#121815]"
+  >
+    <div class="mx-auto box-border max-w-[1200px] px-5 pt-14 pb-16 sm:px-8 sm:pt-[72px] sm:pb-20 min-[1001px]:px-10 min-[1001px]:pt-[88px] min-[1001px]:pb-24">
       <!-- Section Header -->
-      <div class="max-w-2xl">
-        <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-          Everything a household needs
-        </h2>
-        <p class="mt-2 text-sm text-ink-muted sm:text-base">
-          One app for daily entries, monthly planning and settling up between families.
-        </p>
+      <div class="font-['JetBrains_Mono',monospace] text-[13px] tracking-[0.16em] text-[#56635D] uppercase">
+        Features
+      </div>
+      <h2 class="mt-[18px] text-[clamp(36px,9vw,46px)] leading-[1.02] font-extrabold tracking-[-0.05em] sm:text-[clamp(44px,6.5vw,58px)] min-[1001px]:text-[64px]">
+        Everything a household <span class="text-[#2C5A4D]">needs.</span>
+      </h2>
+      <p class="mt-5 text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
+        One app for daily entries, monthly planning and settling up between families.
+      </p>
+
+      <!-- Top 3 Feature Cards (01 - 03) -->
+      <div class="mt-10 grid grid-cols-1 gap-5 min-[1001px]:mt-14 min-[1001px]:grid-cols-3">
+        <!-- 01: Household & personal tracking -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">01</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Household &amp; personal tracking
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Log every expense and income with category, date and payment mode: UPI, Cash, Credit Card, Debit Card or Bank Transfer. Share with the household, or keep it private with one tap.
+          </p>
+          <div class="mt-auto flex flex-wrap gap-2 pt-5">
+            <span class="rounded-full bg-[#F0F2EE] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Shared</span>
+            <span class="rounded-full bg-[#F0F2EE] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Only you</span>
+          </div>
+        </div>
+
+        <!-- 02: Category budgets -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">02</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Category budgets
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Set monthly limits for groceries, utilities and more, and track live progress before the month ends.
+          </p>
+          <div class="mt-auto pt-5">
+            <div class="flex justify-between p-0 text-[13px] font-semibold">
+              <span>Groceries</span>
+              <span class="font-medium text-[#56635D]">On track · 62%</span>
+            </div>
+            <div class="mt-1.5 h-1.5 rounded-[3px] bg-[#E9EBE6]">
+              <div class="h-full w-[62%] rounded-[3px] bg-[#2C5A4D]" />
+            </div>
+            <div class="flex justify-between pt-3 text-[13px] font-semibold">
+              <span>Utilities</span>
+              <span class="font-medium text-[#56635D]">Near limit · 88%</span>
+            </div>
+            <div class="mt-1.5 h-1.5 rounded-[3px] bg-[#E9EBE6]">
+              <div class="h-full w-[88%] rounded-[3px] bg-[#E08A2E]" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 03: Credit & Debit -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">03</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Credit &amp; Debit
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Record what you lent and borrowed across relatives, neighbors or other families, with a clear running balance.
+          </p>
+          <div class="mt-auto flex gap-[10px] pt-5">
+            <div class="flex-1 rounded-[14px] bg-[#E3EDE8] px-[14px] py-3 text-[12px]">
+              <span class="text-[#3F4B46]">You will get</span>
+              <b class="mt-0.5 block text-[19px] tracking-[-0.02em] text-[#2C5A4D]">₹12,500</b>
+            </div>
+            <div class="flex-1 rounded-[14px] bg-[#FBE4DF] px-[14px] py-3 text-[12px]">
+              <span class="text-[#7A3A2E]">You will give</span>
+              <b class="mt-0.5 block text-[19px] tracking-[-0.02em] text-[#B03A2A]">₹4,000</b>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <!-- Bento Grid -->
-      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
-        <!-- Featured Dark Card (spans 2 rows on desktop) -->
-        <article class="flex flex-col justify-between rounded-2xl bg-forest p-6 text-white shadow-sm md:row-span-2">
-          <div>
-            <div class="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-forest-muted text-[#B9D3C7]" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
-                <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
-              </svg>
+      <!-- Showcase Feature Card (04 · RECURRING) -->
+      <div class="mt-5 box-border flex flex-col items-stretch gap-8 rounded-[32px] border border-[#E4E6E1] bg-white p-5 min-[1001px]:flex-row min-[1001px]:items-center min-[1001px]:gap-10">
+        <!-- Dark Left Visual -->
+        <div class="relative flex h-auto w-full flex-none flex-col gap-5 overflow-hidden rounded-[26px] bg-[linear-gradient(135deg,#0F1F1A_0%,#2C5A4D_160%)] p-6 shadow-[0_24px_50px_rgba(18,24,21,0.2)] min-[720px]:block min-[720px]:h-[360px] min-[720px]:p-0 min-[1001px]:w-auto min-[1001px]:min-w-0 min-[1001px]:flex-[1.2]">
+          <div class="min-[720px]:absolute min-[720px]:top-[34px] min-[720px]:right-[310px] min-[720px]:left-9 min-[1001px]:right-[275px] min-[1140px]:right-[310px]">
+            <div class="font-['JetBrains_Mono',monospace] text-[12px] tracking-[0.14em] text-[#8FD6B8]">
+              AUTO-SCHEDULED
             </div>
-            <h3 class="text-xl font-bold leading-snug">
-              Household &amp; personal tracking
-            </h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-white/80">
-              Log every expense and income entry with a category, date, and payment mode—including UPI, Cash, Credit Card, Debit Card, and Bank Transfer—in seconds. Share it with your household ledger so everyone stays aligned, or mark personal entries private with one tap.
-            </p>
-            <p class="mt-2 text-sm leading-relaxed text-white/80">
-              Personal entries are hidden from your family and left out of household totals.
-            </p>
-
-            <!-- Mini In-Card Preview -->
-            <div class="mt-6 space-y-2.5 rounded-xl bg-white/8 p-3.5 ring-1 ring-white/10">
-              <div class="flex items-center justify-between text-xs">
-                <span class="font-semibold text-white">Groceries · UPI</span>
-                <span class="rounded-full bg-[#2E6F57] px-2 py-0.5 text-[10px] font-semibold text-[#D5EFE4]">
-                  Shared
-                </span>
-              </div>
-              <div class="flex items-center justify-between text-xs">
-                <span class="font-semibold text-white">Personal gift · Cash</span>
-                <span class="rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white/85">
-                  Only you
-                </span>
-              </div>
+            <div class="mt-[14px] text-[34px] leading-[1.02] font-extrabold tracking-[-0.045em] text-white sm:text-[42px] min-[720px]:text-[46px] min-[1001px]:text-[38px] min-[1140px]:text-[46px]">
+              Set it once. <span class="text-[#8FD6B8]">It repeats.</span>
             </div>
           </div>
 
-          <div class="mt-6 flex flex-wrap gap-2">
-            <span
-              v-for="tag in featuredTags"
-              :key="tag"
-              class="rounded-full bg-forest-muted px-3 py-1 text-xs font-medium text-white/95"
-            >
-              {{ tag }}
-            </span>
-          </div>
-        </article>
-
-        <!-- Category Budgets -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
-                <path d="M22 12A10 10 0 0 0 12 2v10z" />
-              </svg>
-            </div>
-            <h3 class="text-base font-bold text-ink">Category budgets</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Set monthly limits for groceries, utilities, dining, and more. Track live progress bars to see what is on track, near limit, or over budget before the month ends.
-            </p>
+          <div class="order-3 flex flex-wrap gap-2 min-[720px]:absolute min-[720px]:bottom-8 min-[720px]:left-9">
+            <span class="rounded-full bg-white/14 px-3 py-1.5 text-[13px] font-medium text-white">Daily</span>
+            <span class="rounded-full bg-white/14 px-3 py-1.5 text-[13px] font-medium text-white">Weekly</span>
+            <span class="rounded-full bg-[#8FD6B8] px-3 py-1.5 text-[13px] font-semibold text-[#0F1F1A]">Monthly</span>
+            <span class="rounded-full bg-white/14 px-3 py-1.5 text-[13px] font-medium text-white">Yearly</span>
           </div>
 
-          <div class="mt-4 space-y-2 border-t border-black/5 pt-3.5">
-            <div>
-              <div class="flex justify-between text-[11px] font-semibold">
-                <span class="text-ink">Groceries</span>
-                <span class="text-[#1D5441]">On track · 62%</span>
-              </div>
-              <div class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-sage-light">
-                <div class="h-full w-[62%] rounded-full bg-forest" />
-              </div>
-            </div>
-            <div>
-              <div class="flex justify-between text-[11px] font-semibold">
-                <span class="text-ink">Utilities</span>
-                <span class="text-[#9A5B25]">Near limit · 88%</span>
-              </div>
-              <div class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-[#FDF1E7]">
-                <div class="h-full w-[88%] rounded-full bg-[#D9822B]" />
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Credit & Debit -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="m17 2 4 4-4 4" />
-                <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
-                <path d="m7 22-4-4 4-4" />
-                <path d="M21 13v1a4 4 0 0 1-4 4H3" />
-              </svg>
-            </div>
-            <h3 class="text-base font-bold text-ink">Credit &amp; Debit</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Record what you lent and borrowed across relatives, neighbors, or other families. Keep a clear running balance so settling up never feels awkward.
-            </p>
-          </div>
-
-          <div class="mt-4 grid grid-cols-2 gap-2 border-t border-black/5 pt-3.5">
-            <div class="rounded-xl bg-sage-light px-3 py-2">
-              <p class="text-[10px] font-medium text-ink-muted">You will get</p>
-              <p class="text-sm font-bold text-forest">₹12,500</p>
-            </div>
-            <div class="rounded-xl bg-blush px-3 py-2">
-              <p class="text-[10px] font-medium text-ink-muted">You will give</p>
-              <p class="text-sm font-bold text-[#8A2C22]">₹4,000</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Recurring Transactions (spans 2 columns on desktop) -->
-        <article class="grid grid-cols-1 items-center gap-6 rounded-2xl border border-black/5 bg-white p-6 md:col-span-2 sm:grid-cols-12">
-          <div class="sm:col-span-7">
-            <div class="flex items-start gap-4">
-              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                  <path d="M3 3v5h5" />
-                  <path d="M12 7v5l3 2" />
-                </svg>
-              </div>
+          <div class="order-2 flex flex-col gap-3 min-[720px]:contents">
+            <div class="box-border flex w-full items-center justify-between rounded-[16px] border border-white/18 bg-white/10 px-4 py-[14px] text-white min-[720px]:absolute min-[720px]:top-16 min-[720px]:right-8 min-[720px]:w-[250px]">
               <div>
-                <h3 class="text-base font-bold text-ink">Recurring transactions</h3>
-                <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-                  Rent, school fees, maid salaries, and utility bills repeat automatically on a daily, weekly, monthly, or yearly schedule until you pause or stop them.
-                </p>
-                <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-                  Repeat daily, weekly, monthly or yearly, with a start and end date. The app shows 'Repeats every month on the 9th.'
-                </p>
+                <div class="text-[14px] font-semibold">
+                  House Rent
+                </div>
+                <div class="mt-0.5 text-[12px] opacity-70">
+                  Monthly · 1st
+                </div>
               </div>
+              <b class="text-[15px]">₹18,500</b>
             </div>
 
-            <div class="mt-4 flex flex-wrap gap-1.5 pl-15">
-              <span class="rounded-full bg-sage-light px-3 py-1 text-xs font-semibold text-forest">Daily</span>
-              <span class="rounded-full bg-sage-light px-3 py-1 text-xs font-semibold text-forest">Weekly</span>
-              <span class="rounded-full bg-forest px-3 py-1 text-xs font-semibold text-white">Monthly</span>
-              <span class="rounded-full bg-sage-light px-3 py-1 text-xs font-semibold text-forest">Yearly</span>
-            </div>
-          </div>
-
-          <div class="space-y-2 rounded-xl border border-black/5 bg-cream/70 p-3.5 sm:col-span-5">
-            <p class="text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-              Auto-scheduled
-            </p>
-            <div class="flex items-center justify-between rounded-lg bg-white px-3 py-2 shadow-2xs">
+            <div class="box-border flex w-full items-center justify-between rounded-[16px] border border-white/18 bg-white/10 px-4 py-[14px] text-white min-[720px]:absolute min-[720px]:top-[152px] min-[720px]:right-8 min-[720px]:w-[250px]">
               <div>
-                <p class="text-xs font-semibold text-ink">House Rent</p>
-                <p class="text-[10px] text-ink-muted">Monthly · 1st</p>
+                <div class="text-[14px] font-semibold">
+                  Internet &amp; Wi-Fi
+                </div>
+                <div class="mt-0.5 text-[12px] opacity-70">
+                  Monthly · 10th
+                </div>
               </div>
-              <span class="text-xs font-bold text-ink">₹18,500</span>
+              <b class="text-[15px]">₹999</b>
             </div>
-            <div class="flex items-center justify-between rounded-lg bg-white px-3 py-2 shadow-2xs">
-              <div>
-                <p class="text-xs font-semibold text-ink">Internet &amp; Wi-Fi</p>
-                <p class="text-[10px] text-ink-muted">Monthly · 10th</p>
+          </div>
+        </div>
+
+        <!-- Right Description -->
+        <div class="min-w-0 flex-1 px-2 pb-2 min-[1001px]:px-0 min-[1001px]:pr-6 min-[1001px]:pb-0">
+          <div class="font-['JetBrains_Mono',monospace] text-[12px] tracking-[0.14em] text-[#56635D]">
+            04 · RECURRING
+          </div>
+          <h3 class="mt-4 text-[28px] leading-[1.1] font-extrabold tracking-[-0.04em] sm:text-[34px]">
+            Recurring transactions
+          </h3>
+          <p class="mt-4 text-[16px] leading-[1.7] text-[#56635D]">
+            Rent, school fees, maid salaries and utility bills repeat automatically on a daily, weekly, monthly or yearly schedule until you pause or stop them. Choose a start and end date, and the app shows “Repeats every month on the 9th”.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom 6 Feature Cards (05 - 10) -->
+      <div class="mt-5 grid grid-cols-1 gap-5 min-[1001px]:grid-cols-3">
+        <!-- 05: Alerts -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">05</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Alerts
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Family spend alerts tell you when anyone logs an expense. Budget alerts warn you when a category nears its limit. Turn each on or off.
+          </p>
+          <div class="mt-auto pt-5">
+            <div class="rounded-xl bg-[#F3F3F0] px-[14px] py-3 text-[13px]">
+              Rakesh added <b>₹1,240</b> in Groceries
+            </div>
+          </div>
+        </div>
+
+        <!-- 06: Custom categories -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">06</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Custom categories
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Create categories, colors and icons for your home, from festival shopping and pooja supplies to tuition and pet care.
+          </p>
+          <div class="mt-auto flex flex-wrap gap-2 pt-5">
+            <span class="rounded-full bg-[#DCE8E2] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Puja</span>
+            <span class="rounded-full bg-[#FBEBD9] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Tuition</span>
+            <span class="rounded-full bg-[#FBE4DF] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Pets</span>
+            <span class="rounded-full border border-dashed border-[#B9C0BA] bg-white px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">+ New</span>
+          </div>
+        </div>
+
+        <!-- 07: Members & families -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">07</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Members &amp; families
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Invite parents, partners or roommates, and switch between families, homes or small organizations. Join another family with an invite code.
+          </p>
+          <div class="mt-auto pt-5">
+            <div class="flex items-center justify-between border-t border-[#E9EBE6] pt-[10px] text-[13px] font-semibold">
+              <div class="flex pl-2">
+                <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#DCE8E2] text-[11px] font-semibold">A</span>
+                <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#DDE3F3] text-[11px] font-semibold">R</span>
+                <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#F6E8CC] text-[11px] font-semibold">D</span>
+                <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#F5D9D6] text-[11px] font-semibold">M</span>
               </div>
-              <span class="text-xs font-bold text-ink">₹999</span>
+              Sharma Parivar
             </div>
           </div>
-        </article>
+        </div>
 
-        <!-- Alerts -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
-                <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
-              </svg>
+        <!-- 08: Reports -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">08</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Reports
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            See your month by week and by category, with amounts and percentages. Switch between Household and Personal.
+          </p>
+          <div class="mt-auto pt-5">
+            <div class="border-t border-[#E9EBE6] pt-[10px]">
+              <div class="flex justify-between py-1.5 text-[13px] font-semibold">
+                <span>Groceries</span>
+                <span class="font-medium text-[#56635D]">₹6,200 · 42%</span>
+              </div>
+              <div class="flex justify-between py-1.5 text-[13px] font-semibold">
+                <span>Utilities</span>
+                <span class="font-medium text-[#56635D]">₹2,850 · 19%</span>
+              </div>
             </div>
-            <h3 class="text-base font-bold text-ink">Alerts</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Family spend alerts tell you when anyone logs an expense. Budget alerts tell you when a category nears its limit. Turn each on or off.
-            </p>
           </div>
-          <div class="mt-4 rounded-xl bg-cream px-3 py-2 text-[11px] font-medium text-ink">
-            Rakesh added <span class="font-bold">₹1,240</span> in Groceries
-          </div>
-        </article>
+        </div>
 
-        <!-- Custom Categories -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z" />
-                <path d="M7 7h.01" />
-              </svg>
+        <!-- 09: Spend by member -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">09</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Spend by member
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            See how much each family member spent this month, without asking.
+          </p>
+          <div class="mt-auto pt-5">
+            <div class="border-t border-[#E9EBE6] pt-[10px]">
+              <div class="flex justify-between py-1.5 text-[13px] font-semibold">
+                <span>Aarav</span>
+                <span class="font-medium text-[#56635D]">₹8,400</span>
+              </div>
+              <div class="flex justify-between py-1.5 text-[13px] font-semibold">
+                <span>Meera</span>
+                <span class="font-medium text-[#56635D]">₹5,250</span>
+              </div>
             </div>
-            <h3 class="text-base font-bold text-ink">Custom categories</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Create custom categories, colors, and icons tailored to your home—from festival shopping and pooja supplies to tuition and pet care.
-            </p>
           </div>
-          <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded-full bg-[#E8F4EF] px-2.5 py-1 text-[11px] font-semibold text-[#1D5441]">Puja</span>
-            <span class="rounded-full bg-[#FDF1E7] px-2.5 py-1 text-[11px] font-semibold text-[#9A5B25]">Tuition</span>
-            <span class="rounded-full bg-[#FCEEEF] px-2.5 py-1 text-[11px] font-semibold text-[#9B3640]">Pets</span>
-            <span class="rounded-full border border-dashed border-forest/30 px-2.5 py-1 text-[11px] font-semibold text-forest">+ New</span>
-          </div>
-        </article>
+        </div>
 
-        <!-- Members & Families -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </div>
-            <h3 class="text-base font-bold text-ink">Members &amp; families</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Invite parents, partners, or roommates with simple roles, and switch effortlessly between multiple families, homes, or small organizations.
-            </p>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Join another family with an invite code and switch between families in one tap.
-            </p>
+        <!-- 10: Ledger & filters -->
+        <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
+          <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">10</span>
+          <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
+            Ledger &amp; filters
+          </h3>
+          <p class="mt-[10px] text-[15.5px] leading-[1.65] text-[#56635D]">
+            Search every entry. Filter by expense or income, household or personal, month or date range, category and who added it.
+          </p>
+          <div class="mt-auto flex flex-wrap gap-2 pt-5">
+            <span class="rounded-full bg-[#F0F2EE] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Expense / Income</span>
+            <span class="rounded-full bg-[#F0F2EE] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Date range</span>
+            <span class="rounded-full bg-[#F0F2EE] px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">Member</span>
           </div>
-          <div class="mt-4 flex items-center justify-between border-t border-black/5 pt-3">
-            <div class="flex -space-x-2">
-              <span class="flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#D4E7DD] text-[10px] font-bold text-forest">A</span>
-              <span class="flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#DCE3F7] text-[10px] font-bold text-[#2D4478]">R</span>
-              <span class="flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#F5E7C8] text-[10px] font-bold text-[#7A5B18]">D</span>
-              <span class="flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#F5D6D3] text-[10px] font-bold text-[#7E2B24]">M</span>
-            </div>
-            <span class="text-[11px] font-semibold text-forest">Sharma Parivar</span>
-          </div>
-        </article>
-
-        <!-- Reports -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 3v18h18" />
-                <path d="M18 17V9" />
-                <path d="M13 17V5" />
-                <path d="M8 17v-3" />
-              </svg>
-            </div>
-            <h3 class="text-base font-bold text-ink">Reports</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              See your month by week and by category, with amounts and percentages. Switch between Household and Personal.
-            </p>
-          </div>
-          <div class="mt-4 space-y-2 border-t border-black/5 pt-3.5">
-            <div class="flex items-center justify-between text-[11px] font-semibold">
-              <span class="text-ink">Groceries</span>
-              <span class="text-forest">₹6,200 · 42%</span>
-            </div>
-            <div class="flex items-center justify-between text-[11px] font-semibold">
-              <span class="text-ink">Utilities</span>
-              <span class="text-ink-muted">₹2,850 · 19%</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Spend by Member -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </div>
-            <h3 class="text-base font-bold text-ink">Spend by member</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              See how much each family member spent this month, without asking.
-            </p>
-          </div>
-          <div class="mt-4 space-y-2 border-t border-black/5 pt-3.5">
-            <div class="flex items-center justify-between text-[11px] font-semibold">
-              <span class="text-ink">Aarav</span>
-              <span class="text-forest">₹8,400</span>
-            </div>
-            <div class="flex items-center justify-between text-[11px] font-semibold">
-              <span class="text-ink">Meera</span>
-              <span class="text-ink-muted">₹5,250</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Ledger and Filters -->
-        <article class="flex flex-col justify-between rounded-2xl border border-black/5 bg-white p-6">
-          <div>
-            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-sage-light text-forest" aria-hidden="true">
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
-              </svg>
-            </div>
-            <h3 class="text-base font-bold text-ink">Ledger and filters</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
-              Search every entry. Filter by expense or income, household or personal, month or date range, category and who added it.
-            </p>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-1.5 border-t border-black/5 pt-3.5">
-            <span class="rounded-full bg-sage-light px-2.5 py-1 text-[11px] font-semibold text-forest">Expense / Income</span>
-            <span class="rounded-full bg-cream px-2.5 py-1 text-[11px] font-semibold text-ink">Date range</span>
-            <span class="rounded-full bg-cream px-2.5 py-1 text-[11px] font-semibold text-ink">Member</span>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 </template>
-
-<script setup lang="ts">
-const featuredTags = ['Categories', 'Income', 'UPI & cash', 'Ledger', 'Reports']
-</script>
