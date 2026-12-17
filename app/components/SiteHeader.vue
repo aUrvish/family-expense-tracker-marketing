@@ -32,7 +32,7 @@
       <!-- CTA + Mobile Menu Toggle -->
       <div class="flex items-center gap-2.5 sm:gap-3">
         <NuxtLink
-          to="/#pricing"
+          to="/pricing"
           class="inline-flex h-10 items-center rounded-full bg-[#2C5A4D] px-4 text-[14px] font-semibold text-white no-underline transition-colors hover:bg-[#23493E] sm:h-12 sm:px-6 sm:text-[16px]"
         >
           Get the app
@@ -84,7 +84,7 @@ const mobileMenuOpen = ref(false)
 const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'Features', href: '/features' },
-  { label: 'Pricing', href: '/#pricing' },
+  { label: 'Pricing', href: '/pricing' },
   { label: 'Docs', href: '/docs' },
   { label: 'Blog', href: '/blog' }
 ]
