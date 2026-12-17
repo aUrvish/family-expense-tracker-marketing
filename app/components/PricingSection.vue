@@ -1,37 +1,43 @@
 <template>
-  <section id="pricing" class="py-14 sm:py-20">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <!-- Centered Header -->
-      <div class="mx-auto max-w-xl text-center">
-        <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-          Simple pricing for every home
-        </h2>
-        <p class="mt-2 text-sm text-ink-muted sm:text-base">
-          Download free from Google Play and upgrade when you need more.
-        </p>
+  <section
+    id="pricing"
+    class="border-t border-[#E4E6E1] bg-white font-['Inter',system-ui,sans-serif] leading-[normal] text-[#121815]"
+  >
+    <div class="mx-auto box-border max-w-[1200px] px-5 pt-14 pb-16 sm:px-8 sm:pt-[72px] sm:pb-20 min-[1001px]:px-10 min-[1001px]:pt-[88px] min-[1001px]:pb-24">
+      <!-- Header & Billing Switch -->
+      <div class="flex flex-col gap-7 min-[1001px]:flex-row min-[1001px]:items-end min-[1001px]:justify-between">
+        <div class="max-w-[620px]">
+          <div class="font-['JetBrains_Mono',monospace] text-[13px] tracking-[0.16em] text-[#56635D] uppercase">
+            Pricing
+          </div>
+          <h2 class="mt-[18px] text-[clamp(34px,8.5vw,44px)] leading-[1.02] font-extrabold tracking-[-0.05em] sm:text-[clamp(42px,6vw,54px)] min-[1001px]:text-[56px]">
+            Simple pricing for every <span class="text-[#2C5A4D]">home.</span>
+          </h2>
+          <p class="mt-4 text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
+            Download free from Google Play and upgrade when you need more.
+          </p>
+        </div>
 
         <!-- Monthly / Annual Tab Control -->
-        <div class="mt-6 flex justify-center">
-          <div class="relative inline-grid w-64 grid-cols-2 rounded-full border border-black/8 bg-white p-1 shadow-2xs">
+        <div class="flex items-center">
+          <div class="relative inline-grid grid-cols-2 rounded-full border border-[#E4E6E1] bg-[#F3F3F0] p-1">
             <button
               type="button"
-              class="rounded-full py-2 text-xs font-semibold transition-colors sm:text-sm"
-              :class="billing === 'monthly' ? 'bg-forest text-white shadow-xs' : 'text-ink-muted hover:text-ink'"
+              class="cursor-pointer rounded-full px-5 py-2.5 text-[14px] font-semibold transition-colors"
+              :class="billing === 'monthly' ? 'bg-[#2C5A4D] text-white' : 'text-[#56635D] hover:text-[#121815]'"
               @click="billing = 'monthly'"
             >
               Monthly
             </button>
             <button
               type="button"
-              class="relative rounded-full py-2 text-xs font-semibold transition-colors sm:text-sm"
-              :class="billing === 'annual' ? 'bg-forest text-white shadow-xs' : 'text-ink-muted hover:text-ink'"
+              class="cursor-pointer rounded-full px-5 py-2.5 text-[14px] font-semibold transition-colors"
+              :class="billing === 'annual' ? 'bg-[#2C5A4D] text-white' : 'text-[#56635D] hover:text-[#121815]'"
               @click="billing = 'annual'"
             >
               Annual
             </button>
-            <span
-              class="pointer-events-none absolute -top-2.5 right-2 rounded-full bg-[#25805E] px-2 py-0.5 text-[10px] font-bold tracking-wide text-white shadow-xs"
-            >
+            <span class="pointer-events-none absolute -top-3 right-2 rounded-full bg-[#DCE8E2] px-2.5 py-0.5 font-['JetBrains_Mono',monospace] text-[10px] font-medium tracking-[0.06em] text-[#2C5A4D] uppercase shadow-2xs">
               Save 20%
             </span>
           </div>
@@ -39,56 +45,87 @@
       </div>
 
       <!-- 3-Column Pricing Grid -->
-      <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div class="mt-12 grid grid-cols-1 gap-5 min-[1001px]:mt-14 min-[1001px]:grid-cols-3">
         <article
           v-for="plan in plans"
           :key="plan.name"
-          class="relative flex flex-col justify-between rounded-2xl bg-white p-7"
-          :class="plan.highlighted ? 'border-2 border-forest shadow-md' : 'border border-black/8'"
+          class="box-border flex flex-col justify-between rounded-[28px] p-7 sm:p-8"
+          :class="plan.highlighted
+            ? 'bg-[linear-gradient(160deg,#0F1F1A_0%,#2C5A4D_160%)] text-white shadow-[0_24px_50px_rgba(18,24,21,0.2)]'
+            : 'border border-[#E4E6E1] bg-[#F7F7F4] text-[#121815]'"
         >
           <div>
-            <div class="flex items-center justify-between gap-2">
-              <h3 class="text-base font-bold text-ink">{{ plan.name }}</h3>
+            <!-- Plan Eyebrow & Badge -->
+            <div class="flex items-center justify-between gap-3">
+              <span
+                class="font-['JetBrains_Mono',monospace] text-[12px] tracking-[0.14em] uppercase"
+                :class="plan.highlighted ? 'text-[#8FD6B8]' : 'text-[#56635D]'"
+              >
+                {{ plan.code }} · {{ plan.name }}
+              </span>
               <span
                 v-if="plan.badge"
-                class="rounded-full bg-sage-light px-2.5 py-0.5 text-[11px] font-semibold text-forest"
+                class="rounded-full bg-[#8FD6B8] px-3 py-1 font-['JetBrains_Mono',monospace] text-[11px] font-medium tracking-[0.06em] text-[#0F1F1A] uppercase"
               >
                 {{ plan.badge }}
               </span>
             </div>
 
-            <p class="mt-1 text-xs text-ink-muted">{{ plan.tagline }}</p>
+            <!-- Plan Name & Tagline -->
+            <h3 class="mt-5 text-[28px] font-extrabold tracking-[-0.03em]">
+              {{ plan.name }}
+            </h3>
+            <p
+              class="mt-2 text-[15px] leading-[1.55]"
+              :class="plan.highlighted ? 'text-white/75' : 'text-[#56635D]'"
+            >
+              {{ plan.tagline }}
+            </p>
 
-            <div class="mt-4">
-              <div class="flex items-baseline gap-1.5">
-                <span class="text-3xl font-extrabold tracking-tight text-ink sm:text-[2rem]">
+            <!-- Price -->
+            <div class="mt-6">
+              <div class="flex items-baseline gap-2">
+                <span class="text-[44px] leading-none font-extrabold tracking-[-0.04em]">
                   {{ billing === 'monthly' ? plan.monthlyPrice : plan.annualPrice }}
                 </span>
-                <span class="text-xs font-medium text-ink-muted">
+                <span
+                  class="text-[14px] font-medium"
+                  :class="plan.highlighted ? 'text-white/70' : 'text-[#56635D]'"
+                >
                   {{ billing === 'monthly' ? plan.monthlyPeriod : plan.annualPeriod }}
                 </span>
               </div>
-              <p class="mt-1 h-4 text-[11px] font-medium text-forest">
+              <p
+                class="mt-2 h-4 font-['JetBrains_Mono',monospace] text-[11px] tracking-[0.04em]"
+                :class="plan.highlighted ? 'text-[#8FD6B8]' : 'text-[#2C5A4D]'"
+              >
                 <template v-if="billing === 'annual' && plan.annualNote">
                   {{ plan.annualNote }}
                 </template>
               </p>
             </div>
 
-            <ul class="mt-5 space-y-2.5 border-t border-black/5 pt-5 text-sm">
+            <!-- Feature List -->
+            <ul
+              class="mt-6 space-y-3 border-t pt-6 text-[14.5px] leading-[1.5]"
+              :class="plan.highlighted ? 'border-white/15' : 'border-[#E4E6E1]'"
+            >
               <li
                 v-for="feature in plan.features"
                 :key="feature.text"
                 class="flex items-start gap-2.5"
-                :class="feature.included ? 'text-ink-muted' : 'text-ink-muted/65'"
+                :class="plan.highlighted
+                  ? (feature.included ? 'text-white/90' : 'text-white/45')
+                  : (feature.included ? 'text-[#2B2F2D]' : 'text-[#56635D]/60')"
               >
                 <svg
                   v-if="feature.included"
-                  class="mt-0.5 h-4 w-4 shrink-0 text-forest"
+                  class="mt-0.5 h-4 w-4 flex-none"
+                  :class="plan.highlighted ? 'text-[#8FD6B8]' : 'text-[#2C5A4D]'"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
-                  stroke-width="2.5"
+                  stroke-width="2.4"
                   stroke-linecap="round"
                   stroke-linejoin="round"
                   aria-hidden="true"
@@ -97,11 +134,11 @@
                 </svg>
                 <svg
                   v-else
-                  class="mt-0.5 h-4 w-4 shrink-0 text-ink-muted/50"
+                  class="mt-0.5 h-4 w-4 flex-none opacity-55"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
-                  stroke-width="2.25"
+                  stroke-width="2.2"
                   stroke-linecap="round"
                   stroke-linejoin="round"
                   aria-hidden="true"
@@ -113,18 +150,18 @@
             </ul>
           </div>
 
-          <!-- TODO: Re-enable the Google Play download button when the app is ready. -->
-          <!-- <div class="mt-7">
+          <!-- Plan CTA -->
+          <div class="mt-8">
             <a
-              href="#"
-              class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-forest px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-forest-hover sm:text-sm"
+              href="#faq"
+              class="inline-flex h-12 w-full items-center justify-center rounded-full px-6 text-[15px] font-semibold no-underline transition-colors"
+              :class="plan.highlighted
+                ? 'bg-white text-[#121815] hover:bg-[#DCE8E2]'
+                : 'border border-[#E4E6E1] bg-white text-[#121815] hover:border-[#2C5A4D] hover:text-[#2C5A4D]'"
             >
-              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
-              </svg>
-              <span>Get it on Google Play</span>
+              {{ plan.cta }}
             </a>
-          </div> -->
+          </div>
         </article>
       </div>
     </div>
@@ -138,6 +175,7 @@ const billing = ref<'monthly' | 'annual'>('annual')
 
 const plans = [
   {
+    code: '01',
     name: 'Free',
     badge: null,
     tagline: 'For individuals or a couple starting out.',
@@ -147,6 +185,7 @@ const plans = [
     annualPeriod: 'forever',
     annualNote: '',
     highlighted: false,
+    cta: 'Start free on Android',
     features: [
       { text: '2 family members', included: true },
       { text: '1 active recurring transaction', included: true },
@@ -158,6 +197,7 @@ const plans = [
     ]
   },
   {
+    code: '02',
     name: 'Pro',
     badge: 'Most popular',
     tagline: 'For active households managing daily bills.',
@@ -167,6 +207,7 @@ const plans = [
     annualPeriod: '/ month',
     annualNote: 'Paid annually',
     highlighted: true,
+    cta: 'Choose Pro',
     features: [
       { text: 'Up to 5 family members', included: true },
       { text: 'Unlimited recurring transactions', included: true },
@@ -178,6 +219,7 @@ const plans = [
     ]
   },
   {
+    code: '03',
     name: 'Max',
     badge: null,
     tagline: 'For joint families, PG homes & power users.',
@@ -187,6 +229,7 @@ const plans = [
     annualPeriod: '/ month',
     annualNote: 'Paid annually',
     highlighted: false,
+    cta: 'Choose Max',
     features: [
       { text: 'Unlimited family members', included: true },
       { text: 'Unlimited recurring transactions', included: true },
