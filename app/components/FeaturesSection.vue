@@ -160,7 +160,8 @@
           </div>
         </div>
 
-        <!-- 06: Custom categories -->
+        <!-- TODO: Re-enable Custom categories when ready on roadmap. -->
+        <!--
         <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">
           <span class="font-['JetBrains_Mono',monospace] text-[13px] text-[#56635D]">06</span>
           <h3 class="pt-7 text-[25px] font-bold tracking-[-0.03em]">
@@ -176,6 +177,7 @@
             <span class="rounded-full border border-dashed border-[#B9C0BA] bg-white px-3 py-1.5 text-[13px] font-medium text-[#2B2F2D]">+ New</span>
           </div>
         </div>
+        -->
 
         <!-- 07: Members & families -->
         <div class="box-border flex min-h-0 min-w-0 flex-col rounded-[28px] border border-[#E4E6E1] bg-white px-6 py-6 sm:px-[30px] sm:pt-[28px] sm:pb-[30px] min-[1001px]:min-h-[260px]">

@@ -15,7 +15,7 @@
             </h1>
 
             <p class="mt-5 max-w-[600px] text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
-              Download free from Google Play and upgrade only when your household needs more members, custom categories, or longer ledger history.
+              Download free from Google Play and upgrade only when your household needs more members, recurring bills, or longer ledger history.
             </p>
           </div>
 
@@ -157,12 +157,15 @@
             <div class="mt-8">
               <a
                 href="#comparison"
-                class="inline-flex h-12 w-full items-center justify-center rounded-full px-6 text-[15px] font-semibold no-underline transition-colors"
+                class="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold no-underline transition-colors"
                 :class="plan.highlighted
                   ? 'bg-white text-[#121815] hover:bg-[#DCE8E2]'
                   : 'border border-[#E4E6E1] bg-[#F7F7F4] text-[#121815] hover:border-[#2C5A4D] hover:bg-white hover:text-[#2C5A4D]'"
               >
-                {{ plan.cta }}
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
+                </svg>
+                <span>Download on Google Play</span>
               </a>
             </div>
           </article>
@@ -375,7 +378,8 @@ const plans = [
     features: [
       { text: '2 family members', included: true },
       { text: '1 active recurring transaction', included: true },
-      { text: 'No custom categories', included: false },
+      // TODO: Re-enable Custom categories when ready on roadmap.
+      // { text: 'No custom categories', included: false },
       { text: 'Credit & Debit ledger', included: true },
       { text: 'Up to 2 families as owner · join multiple as member', included: true },
       { text: 'Expense & budget alerts', included: true },
@@ -397,7 +401,8 @@ const plans = [
     features: [
       { text: 'Up to 5 family members', included: true },
       { text: 'Unlimited recurring transactions', included: true },
-      { text: 'Up to 10 custom categories', included: true },
+      // TODO: Re-enable Custom categories when ready on roadmap.
+      // { text: 'Up to 10 custom categories', included: true },
       { text: 'Credit & Debit ledger', included: true },
       { text: 'Up to 5 families as owner · join multiple as member', included: true },
       { text: 'Expense & budget alerts', included: true },
@@ -419,7 +424,8 @@ const plans = [
     features: [
       { text: 'Unlimited family members', included: true },
       { text: 'Unlimited recurring transactions', included: true },
-      { text: 'Unlimited custom categories', included: true },
+      // TODO: Re-enable Custom categories when ready on roadmap.
+      // { text: 'Unlimited custom categories', included: true },
       { text: 'Credit & Debit ledger', included: true },
       { text: 'Unlimited families as owner · join multiple as member', included: true },
       { text: 'Expense & budget alerts', included: true },
@@ -441,7 +447,8 @@ const comparisonRows = [
   { label: 'Families you can own', free: 'Up to 2', pro: 'Up to 5', max: 'Unlimited' },
   { label: 'Join families via invite code', free: 'Multiple', pro: 'Multiple', max: 'Multiple' },
   { label: 'Active recurring transactions', free: '1 active', pro: 'Unlimited', max: 'Unlimited' },
-  { label: 'Custom categories & icons', free: '—', pro: 'Up to 10', max: 'Unlimited' },
+  // TODO: Re-enable Custom categories when ready on roadmap.
+  // { label: 'Custom categories & icons', free: '—', pro: 'Up to 10', max: 'Unlimited' },
   { label: 'Ledger history retention', free: '90 days', pro: '1 year', max: '5 years' },
   { label: 'Household & Personal split', free: 'Included', pro: 'Included', max: 'Included' },
   { label: 'Weekly & category reports', free: 'Included', pro: 'Included', max: 'Included' },
@@ -464,7 +471,7 @@ const billingFaqs = [
   },
   {
     question: 'Can I switch plans later as my household grows?',
-    answer: 'Yes. You can start on Free and upgrade to Pro or Max anytime directly through Google Play when you need more members, custom categories, or longer history.'
+    answer: 'Yes. You can start on Free and upgrade to Pro or Max anytime directly through Google Play when you need more members, recurring bills, or longer history.'
   }
 ]
 </script>

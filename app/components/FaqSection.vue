@@ -139,10 +139,11 @@ const faqs = [
     question: 'How long is my ledger history stored?',
     answer: 'Free stores up to 90 days of ledger transactions, Pro stores up to 1 year, and Max stores up to 5 years of full transaction history.'
   },
-  {
-    question: 'Can I create my own custom categories?',
-    answer: 'Yes. Pro lets you create up to 10 custom categories and Max unlocks unlimited custom categories with your choice of icons and colors.'
-  },
+  // TODO: Re-enable Custom categories FAQ when ready on roadmap.
+  // {
+  //   question: 'Can I create my own custom categories?',
+  //   answer: 'Yes. Pro lets you create up to 10 custom categories and Max unlocks unlimited custom categories with your choice of icons and colors.'
+  // },
   {
     question: 'Which payment modes can I track?',
     answer: 'UPI, Cash, Credit Card, Debit Card and Bank Transfer.'
@@ -164,8 +165,8 @@ const faqs = [
     answer: 'Not yet. Kapih Expense Tracker is available on Google Play and you manage everything directly from the Android app.'
   },
   {
-    question: 'How do I export or delete my data?',
-    answer: 'You can export your household and personal data or permanently delete your account and all associated records anytime from app settings.'
+    question: 'How do I delete my data?',
+    answer: 'Email our support team at support@kapihexpence.com with your registered account details, and we will permanently delete your account and all associated data within a week.'
   }
 ]
 </script>

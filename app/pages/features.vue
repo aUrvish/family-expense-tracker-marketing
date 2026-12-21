@@ -348,6 +348,8 @@
                     <span class="rounded-full bg-[#F3EBF9] px-3 py-1.5 text-[#643A8C]">Entertainment</span>
                     <span class="rounded-full bg-[#FBF2D9] px-3 py-1.5 text-[#7A5B18]">Education</span>
                   </div>
+                  <!-- TODO: Re-enable Custom categories when ready on roadmap. -->
+                  <!--
                   <div class="mt-4 border-t border-[#E9EBE6] pt-4">
                     <div class="text-[12px] font-semibold text-[#56635D]">
                       Custom categories
@@ -359,6 +361,7 @@
                       <span class="rounded-full border border-dashed border-[#B9C0BA] bg-white px-3 py-1.5 text-[#2B2F2D]">+ New</span>
                     </div>
                   </div>
+                  -->
                 </div>
               </div>
 
@@ -645,12 +648,13 @@ const features = [
     dark: false,
     eyebrow: 'Categories',
     shortLabel: 'Categories',
-    title: 'Built-in & custom categories',
-    description: 'Start immediately with color-coded categories like Bills, Food, Grocery, Maintenance, Education, Fuel, Insurance, Entertainment, Gifts, and Investment—or create custom categories with your own names, colors, and icons.',
+    // TODO: Re-enable Custom categories wording when ready on roadmap.
+    title: 'Built-in categories',
+    description: 'Start immediately with color-coded categories like Bills, Food, Grocery, Maintenance, Education, Fuel, Insurance, Entertainment, Gifts, and Investment for fast daily logging.',
     points: [
-      'Swipeable color-coded category pills in Add transaction',
-      'Up to 10 custom categories on Pro',
-      'Unlimited custom categories on Max'
+      'Swipeable color-coded category pills in Add transaction'
+      // 'Up to 10 custom categories on Pro',
+      // 'Unlimited custom categories on Max'
     ]
   },
   {
