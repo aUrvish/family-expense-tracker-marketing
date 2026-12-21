@@ -451,7 +451,7 @@ const comparisonRows = [
 
 const billingFaqs = [
   {
-    question: 'Is Kapih free to start?',
+    question: 'Is Kapih Expense Tracker free to start?',
     answer: 'Yes. The Free plan is $0 forever with 2 family members, Credit & Debit tracking, category budgets, alerts, reports, and 90 days of ledger history.'
   },
   {

@@ -10,7 +10,7 @@
           </div>
 
           <h1 class="mt-6 text-[clamp(36px,9vw,48px)] leading-[1.02] font-extrabold tracking-[-0.05em] sm:text-[clamp(46px,6.5vw,58px)] min-[1001px]:text-[64px]">
-            Kapih <span class="text-[#2C5A4D]">Docs.</span>
+            Kapih Expense Tracker <span class="text-[#2C5A4D]">Docs.</span>
           </h1>
 
           <p class="mt-5 max-w-[640px] text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">

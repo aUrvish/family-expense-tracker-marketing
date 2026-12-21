@@ -15,7 +15,7 @@
             </h1>
 
             <p class="mt-5 max-w-[640px] text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
-              Kapih brings shared family bills, personal spending, category budgets, weekly reports, and ledger filters into one calm Android app.
+              Kapih Expense Tracker brings shared family bills, personal spending, category budgets, weekly reports, and ledger filters into one calm Android app.
             </p>
           </div>
 

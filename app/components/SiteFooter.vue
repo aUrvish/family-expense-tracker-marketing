@@ -6,14 +6,13 @@
         <div class="min-[1001px]:col-span-5">
           <NuxtLink
             to="/"
-            class="inline-flex items-center gap-[10px] text-[26px] font-extrabold tracking-[-0.04em] text-white no-underline"
+            class="inline-flex items-center gap-2.5 text-white no-underline"
           >
-            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
-              <rect x="3" y="9" width="34" height="26" rx="8" fill="#2C5A4D" />
-              <rect x="9" y="4" width="16" height="9" rx="4" fill="#C9553F" />
-              <circle cx="29" cy="22" r="3.2" fill="#fff" />
-            </svg>
-            <span>Kapih</span>
+            <img src="/logo.svg" alt="Kapih Expense Tracker logo" class="h-10 w-10 shrink-0 object-contain">
+            <span class="flex flex-col leading-[1.05]">
+              <span class="text-[24px] font-extrabold tracking-[-0.03em] text-white sm:text-[26px]">Kapih</span>
+              <span class="text-[14px] font-semibold tracking-[-0.01em] text-white/70">Expense Tracker</span>
+            </span>
           </NuxtLink>
 
           <p class="mt-4 max-w-[360px] text-[15px] leading-[1.65] text-white/70">
@@ -30,6 +29,26 @@
             >
               support@kapihexpence.com
             </a>
+          </div>
+
+          <div class="mt-6">
+            <NuxtLink
+              to="/pricing"
+              class="inline-flex h-12 items-center gap-[10px] rounded-full bg-[#2C5A4D] pr-[22px] pl-[18px] text-white no-underline transition-colors hover:bg-[#23493E]"
+            >
+              <svg
+                class="h-5 w-5 shrink-0"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
+              </svg>
+              <span class="flex flex-col text-left leading-[1.1]">
+                <span class="text-[10px] font-medium">Get it on</span>
+                <span class="text-[15px] font-semibold tracking-[-0.01em]">Google Play</span>
+              </span>
+            </NuxtLink>
           </div>
         </div>
 
@@ -95,7 +114,7 @@
       <!-- Bottom Copyright & Back to Top Bar -->
       <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-7 sm:flex-row">
         <p class="text-[13px] text-white/55">
-          © {{ new Date().getFullYear() }} Kapih Expence tracker. All rights reserved.
+          © {{ new Date().getFullYear() }} Kapih Expense Tracker. All rights reserved.
         </p>
 
         <button

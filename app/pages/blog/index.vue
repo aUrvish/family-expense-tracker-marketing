@@ -266,7 +266,7 @@
             to="/features"
             class="text-[14px] font-semibold text-[#2C5A4D] no-underline hover:text-[#121815]"
           >
-            Explore features in Kapih →
+            Explore features in Kapih Expense Tracker →
           </NuxtLink>
           <button
             type="button"
@@ -338,7 +338,7 @@ const allPosts: BlogPost[] = [
     date: 'Nov 10, 2026',
     content: [
       'Shared budgets break down when people feel every coffee or surprise gift is under scrutiny. Privacy helps households stick with tracking long-term.',
-      'In Kapih, toggling Personal on Add transaction marks the entry visible only to you and leaves it completely out of household totals and family alerts.',
+      'In Kapih Expense Tracker, toggling Personal on Add transaction marks the entry visible only to you and leaves it completely out of household totals and family alerts.',
       'Switch between Household and Personal anytime on both the Home dashboard and the Reports screen.'
     ]
   },
@@ -352,7 +352,7 @@ const allPosts: BlogPost[] = [
     date: 'Nov 2, 2026',
     content: [
       'Fixed monthly commitments like house rent, Internet & Wi-Fi, maid salaries, and school fees rarely change month to month.',
-      'Enable Repeat transaction while adding an entry, pick Monthly (or Daily, Weekly, Yearly), set your start date, and let Kapih record them automatically.',
+      'Enable Repeat transaction while adding an entry, pick Monthly (or Daily, Weekly, Yearly), set your start date, and let Kapih Expense Tracker record them automatically.',
       'You can pause, edit, or stop any schedule anytime from Manage → Recurring transactions.'
     ]
   },

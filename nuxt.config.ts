@@ -10,7 +10,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: 'Kapih Expence tracker — The whole family\'s money, in one calm place.',
+      title: 'Kapih Expense Tracker — The whole family\'s money, in one calm place.',
       meta: [
         {
           name: 'description',

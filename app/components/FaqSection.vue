@@ -161,7 +161,7 @@ const faqs = [
   },
   {
     question: 'Is there a web version?',
-    answer: 'Not yet. Kapih Expence tracker is available on Google Play and you manage everything directly from the Android app.'
+    answer: 'Not yet. Kapih Expense Tracker is available on Google Play and you manage everything directly from the Android app.'
   },
   {
     question: 'How do I export or delete my data?',

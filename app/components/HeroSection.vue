@@ -36,7 +36,7 @@
           </h1>
 
           <p class="mt-[22px] max-w-[560px] text-[17px] leading-[1.65] text-[#4F5B55] sm:mt-8 sm:text-[20px]">
-            Kapih tracks shared household spending and your own, helps you plan with budgets by category, and shows you who spent what.
+            Kapih Expense Tracker tracks shared household spending and your own, helps you plan with budgets by category, and shows you who spent what.
           </p>
 
           <div class="mt-7 flex flex-wrap items-center gap-3 sm:mt-9 sm:gap-4">
@@ -45,17 +45,12 @@
               class="inline-flex h-12 items-center gap-[10px] rounded-full bg-[#2C5A4D] pr-[22px] pl-[18px] text-white no-underline transition-colors hover:bg-[#23493E]"
             >
               <svg
-                width="20"
-                height="20"
+                class="h-5 w-5 shrink-0"
                 viewBox="0 0 24 24"
-                fill="none"
-                stroke="#fff"
-                stroke-width="1.8"
-                stroke-linejoin="round"
+                fill="currentColor"
                 aria-hidden="true"
               >
-                <path d="M5 3l15 9-15 9z" />
-                <path d="M5 3l9 9M5 21l9-9" />
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
               </svg>
               <span class="flex flex-col leading-[1.1]">
                 <span class="text-[10px] font-medium">Get it on</span>
