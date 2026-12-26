@@ -107,7 +107,7 @@
 
           <div class="px-2 pt-5 pb-1">
             <NuxtLink
-              to="/blog"
+              :to="`/blog/${post.slug}`"
               class="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#2C5A4D] no-underline transition-colors group-hover:text-[#121815]"
             >
               <span>Read guide</span>
@@ -133,30 +133,7 @@
 </template>
 
 <script setup lang="ts">
-const posts = [
-  {
-    id: 1,
-    category: 'Budgeting',
-    coverBg: 'bg-[#DCE8E0]',
-    title: 'How to set a realistic monthly grocery & utility budget',
-    summary: 'A simple 3-step method to review past bills, set calm category limits, and avoid mid-month surprises.',
-    date: 'Nov 28, 2026'
-  },
-  {
-    id: 2,
-    category: 'Families',
-    coverBg: 'bg-[#E7EDE8]',
-    title: 'Tracking shared expenses across parents, partners & joint homes',
-    summary: 'Keep daily UPI and cash entries transparent so everyone knows what was spent and what needs settling.',
-    date: 'Nov 19, 2026'
-  },
-  {
-    id: 3,
-    category: 'Privacy',
-    coverBg: 'bg-[#D6E3DC]',
-    title: 'Why keeping personal spending private makes family budgets work',
-    summary: 'Share rent, groceries, and bills with your household while keeping personal gifts and savings just for you.',
-    date: 'Nov 10, 2026'
-  }
-]
+import { blogPosts } from '~/utils/blogPosts'
+
+const posts = blogPosts.slice(0, 3)
 </script>
