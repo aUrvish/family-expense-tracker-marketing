@@ -14,7 +14,7 @@
           <section>
             <h2 class="text-base font-bold text-ink">1. Your rights under GDPR</h2>
             <p class="mt-2">
-              If you are located in the European Economic Area (EEA) or UK, you have the right to access, correct, export (data portability), restrict, or request complete erasure of your personal data held by Kapih Expence tracker.
+              If you are located in the European Economic Area (EEA) or UK, you have the right to access, correct, export (data portability), restrict, or request complete erasure of your personal data held by Kapih Expense Tracker.
             </p>
           </section>
 

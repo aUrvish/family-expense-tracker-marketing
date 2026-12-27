@@ -1,8 +1,8 @@
 <template>
-  <div class="min-h-screen bg-cream text-ink">
+  <div>
     <NuxtRouteAnnouncer />
-    <SiteHeader />
-    <NuxtPage />
-    <SiteFooter />
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
   </div>
 </template>

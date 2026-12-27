@@ -1,148 +1,98 @@
 <template>
-  <main class="py-12 sm:py-16">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <!-- Page Header -->
-      <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-        <div class="max-w-2xl">
-          <span class="inline-block rounded-full bg-sage-light px-3 py-1 text-xs font-semibold text-forest">
-            Blog
-          </span>
-          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-            Guides for calmer family finances
+  <main class="font-['Inter',system-ui,sans-serif] leading-[normal] text-[#121815]">
+    <!-- Page Header -->
+    <section class="border-b border-[#E4E6E1] bg-[radial-gradient(ellipse_60%_55%_at_70%_15%,#FFFFFF_0%,#F4F4F1_70%)]">
+      <div class="mx-auto box-border max-w-[1200px] px-5 pt-10 pb-14 sm:px-8 sm:pt-14 sm:pb-16 min-[1001px]:px-10 min-[1001px]:pt-16 min-[1001px]:pb-20">
+        <div class="max-w-[680px]">
+          <div class="inline-flex items-center gap-2 rounded-full border border-[#E4E6E1] bg-white px-3.5 py-1.5 font-['JetBrains_Mono',monospace] text-[12px] font-medium tracking-[0.12em] text-[#2C5A4D] uppercase">
+            <span class="h-2 w-2 rounded-full bg-[#2C5A4D]" />
+            <span>Blog · Family finance guides</span>
+          </div>
+
+          <h1 class="mt-6 text-[clamp(36px,9vw,48px)] leading-[1.02] font-extrabold tracking-[-0.05em] sm:text-[clamp(46px,6.5vw,58px)] min-[1001px]:text-[64px]">
+            Guides for calmer <span class="text-[#2C5A4D]">family finances.</span>
           </h1>
-          <p class="mt-2.5 text-base text-ink-muted">
+
+          <p class="mt-5 max-w-[600px] text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
             Practical tips on household budgeting, splitting shared bills, and building healthy money habits together.
           </p>
         </div>
+      </div>
+    </section>
 
-        <!-- Category Filter Pills -->
-        <div class="flex flex-wrap gap-2">
-          <button
-            v-for="cat in categories"
-            :key="cat"
-            type="button"
-            class="rounded-full px-4 py-1.5 text-xs font-semibold transition-colors"
-            :class="selectedCategory === cat ? 'bg-forest text-white' : 'border border-black/8 bg-white text-ink-muted hover:text-ink'"
-            @click="selectedCategory = cat"
+    <!-- 3-Column Masonry Blog Grid (Latest First) -->
+    <section class="bg-[#F3F3F0]">
+      <div class="mx-auto box-border max-w-[1200px] px-5 pt-12 pb-16 sm:px-8 sm:pt-14 sm:pb-20 min-[1001px]:px-10 min-[1001px]:pt-16 min-[1001px]:pb-24">
+        <div class="columns-1 gap-6 space-y-6 md:columns-2 lg:columns-3">
+          <NuxtLink
+            v-for="(post, idx) in posts"
+            :key="post.id"
+            :to="`/blog/${post.slug}`"
+            class="group block break-inside-avoid rounded-[26px] border border-[#E4E6E1] bg-white p-4 no-underline shadow-[0_8px_24px_rgba(18,24,21,0.03)] transition-all duration-200 hover:-translate-y-1 hover:border-[#C7CEC9] hover:shadow-[0_20px_44px_rgba(18,24,21,0.08)]"
           >
-            {{ cat }}
-          </button>
+            <!-- Editorial Cover Image -->
+            <div
+              class="w-full overflow-hidden rounded-[18px] bg-[#DCE8E0]"
+              :class="idx % 3 === 1 ? 'aspect-[4/3]' : 'aspect-[16/9]'"
+            >
+              <img
+                :src="post.coverImage"
+                :alt="post.title"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                loading="lazy"
+              >
+            </div>
+
+            <!-- Card Copy -->
+            <div class="px-2 pt-4">
+              <p class="font-['JetBrains_Mono',monospace] text-[11.5px] tracking-[0.08em] text-[#56635D] uppercase">
+                {{ post.date }}
+              </p>
+
+              <h2 class="mt-2 text-[20px] leading-[1.3] font-bold tracking-[-0.025em] text-[#121815] transition-colors group-hover:text-[#2C5A4D]">
+                {{ post.title }}
+              </h2>
+
+              <p class="mt-2.5 text-[14.5px] leading-[1.65] text-[#56635D]">
+                {{ post.summary }}
+              </p>
+            </div>
+
+            <div class="px-2 pt-4 pb-1">
+              <span class="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#2C5A4D] transition-colors group-hover:text-[#121815]">
+                <span>Read guide</span>
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="transition-transform duration-150 group-hover:translate-x-0.5"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </div>
+          </NuxtLink>
         </div>
       </div>
-
-      <!-- Featured Article -->
-      <article
-        v-if="featuredPost"
-        class="mt-10 grid grid-cols-1 gap-6 rounded-2xl border border-black/6 bg-white p-5 shadow-2xs md:grid-cols-12 md:items-center md:p-6"
-      >
-        <div class="h-52 w-full rounded-xl p-4 md:col-span-5 md:h-60" :class="featuredPost.coverBg">
-          <span class="inline-block rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-forest shadow-2xs">
-            {{ featuredPost.category }}
-          </span>
-        </div>
-        <div class="px-1 md:col-span-7 md:px-4">
-          <p class="text-xs font-medium text-ink-muted">{{ featuredPost.date }}</p>
-          <h2 class="mt-2 text-2xl font-bold leading-snug text-ink">
-            {{ featuredPost.title }}
-          </h2>
-          <p class="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-            {{ featuredPost.summary }}
-          </p>
-        </div>
-      </article>
-
-      <!-- All Posts Grid -->
-      <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
-        <article
-          v-for="post in filteredPosts"
-          :key="post.id"
-          class="rounded-2xl border border-black/5 bg-white p-4 transition-shadow hover:shadow-md"
-        >
-          <div class="h-40 w-full rounded-xl p-3.5" :class="post.coverBg">
-            <span class="inline-block rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-forest shadow-2xs">
-              {{ post.category }}
-            </span>
-          </div>
-
-          <div class="mt-4 px-1 pb-1">
-            <p class="text-xs font-medium text-ink-muted">
-              {{ post.date }}
-            </p>
-            <h3 class="mt-1.5 text-base font-bold leading-snug text-ink">
-              {{ post.title }}
-            </h3>
-            <p class="mt-2 text-xs leading-relaxed text-ink-muted sm:text-sm">
-              {{ post.summary }}
-            </p>
-          </div>
-        </article>
-      </div>
-    </div>
+    </section>
   </main>
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { blogPosts } from '~/utils/blogPosts'
 
-const categories = ['All', 'Budgeting', 'Families', 'Privacy']
-const selectedCategory = ref('All')
-
-const allPosts = [
-  {
-    id: 1,
-    category: 'Budgeting',
-    coverBg: 'bg-[#DCE8E0]',
-    title: 'How to set a realistic monthly grocery & utility budget',
-    summary: 'A simple 3-step method to review past bills, set calm category limits, and avoid mid-month surprises.',
-    date: 'Nov 28, 2026'
-  },
-  {
-    id: 2,
-    category: 'Families',
-    coverBg: 'bg-[#E7EDE8]',
-    title: 'Tracking shared expenses across parents, partners & joint homes',
-    summary: 'Keep daily UPI and cash entries transparent so everyone knows what was spent and what needs settling.',
-    date: 'Nov 19, 2026'
-  },
-  {
-    id: 3,
-    category: 'Privacy',
-    coverBg: 'bg-[#D6E3DC]',
-    title: 'Why keeping personal spending private makes family budgets work',
-    summary: 'Share rent, groceries, and bills with your household while keeping personal gifts and savings just for you.',
-    date: 'Nov 10, 2026'
-  },
-  {
-    id: 4,
-    category: 'Budgeting',
-    coverBg: 'bg-[#E3ECE6]',
-    title: 'Automating rent, school fees, and monthly bills without spreadsheets',
-    summary: 'How recurring transactions save hours every month and keep your upcoming household cash flow predictable.',
-    date: 'Nov 2, 2026'
-  },
-  {
-    id: 5,
-    category: 'Families',
-    coverBg: 'bg-[#D9E6DE]',
-    title: 'Settling Credit & Debit balances cleanly with relatives and neighbors',
-    summary: 'Track what you lent and borrowed in one shared ledger so small favors and split purchases stay clear.',
-    date: 'Oct 24, 2026'
-  },
-  {
-    id: 6,
-    category: 'Privacy',
-    coverBg: 'bg-[#E8EEEA]',
-    title: 'Managing multiple homes with role-based family permissions',
-    summary: 'Switch between your own household and your parents’ ledger without mixing budgets or notifications.',
-    date: 'Oct 14, 2026'
-  }
-]
-
-const featuredPost = computed(() => allPosts[0])
-
-const filteredPosts = computed(() => {
-  const list = allPosts.slice(1)
-  if (selectedCategory.value === 'All') return allPosts
-  return allPosts.filter(post => post.category === selectedCategory.value)
+useSeoMeta({
+  title: 'Blog — Kapih Expense Tracker',
+  description:
+    'Practical tips on household budgeting, splitting shared bills, keeping personal spending private, and building healthy family money habits.',
 })
+
+// Already sorted newest-first in blogPosts
+const posts = blogPosts
 </script>
