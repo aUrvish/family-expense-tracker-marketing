@@ -3,6 +3,7 @@ id: 2
 slug: tracking-shared-family-expenses
 category: Families
 coverBg: bg-[#E7EDE8]
+coverImage: /images/blog/shared-family-expenses.jpg
 readTime: 3 min read
 title: Tracking shared expenses across parents, partners & joint homes
 summary: Keep daily UPI and cash entries transparent so everyone knows what was spent and what needs settling.

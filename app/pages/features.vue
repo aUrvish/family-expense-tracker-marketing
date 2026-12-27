@@ -3,49 +3,19 @@
     <!-- Hero Page Header -->
     <section class="border-b border-[#E4E6E1] bg-[radial-gradient(ellipse_60%_55%_at_70%_15%,#FFFFFF_0%,#F4F4F1_70%)]">
       <div class="mx-auto box-border max-w-[1200px] px-5 pt-10 pb-14 sm:px-8 sm:pt-14 sm:pb-16 min-[1001px]:px-10 min-[1001px]:pt-16 min-[1001px]:pb-20">
-        <div class="flex flex-col gap-10 min-[1001px]:flex-row min-[1001px]:items-end min-[1001px]:justify-between">
-          <div class="max-w-[760px]">
-            <div class="inline-flex items-center gap-2 rounded-full border border-[#E4E6E1] bg-white px-3.5 py-1.5 font-['JetBrains_Mono',monospace] text-[12px] font-medium tracking-[0.12em] text-[#2C5A4D] uppercase">
-              <span class="h-2 w-2 rounded-full bg-[#2C5A4D]" />
-              <span>Product tour · 10 capabilities</span>
-            </div>
-
-            <h1 class="mt-6 text-[clamp(36px,9vw,48px)] leading-[1.02] font-extrabold tracking-[-0.05em] sm:text-[clamp(46px,6.5vw,58px)] min-[1001px]:text-[64px]">
-              Everything a household needs, <span class="text-[#2C5A4D]">explained simply.</span>
-            </h1>
-
-            <p class="mt-5 max-w-[640px] text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
-              Kapih Expense Tracker brings shared family bills, personal spending, category budgets, weekly reports, and ledger filters into one calm Android app.
-            </p>
+        <div class="max-w-[760px]">
+          <div class="inline-flex items-center gap-2 rounded-full border border-[#E4E6E1] bg-white px-3.5 py-1.5 font-['JetBrains_Mono',monospace] text-[12px] font-medium tracking-[0.12em] text-[#2C5A4D] uppercase">
+            <span class="h-2 w-2 rounded-full bg-[#2C5A4D]" />
+            <span>Product tour</span>
           </div>
 
-          <div class="flex flex-wrap gap-3">
-            <NuxtLink
-              to="/pricing"
-              class="inline-flex h-12 items-center rounded-full bg-[#2C5A4D] px-6 text-[15px] font-semibold text-white no-underline transition-colors hover:bg-[#23493E]"
-            >
-              View pricing
-            </NuxtLink>
-            <NuxtLink
-              to="/docs"
-              class="inline-flex h-12 items-center rounded-full border border-[#E4E6E1] bg-white px-6 text-[15px] font-semibold text-[#121815] no-underline transition-colors hover:border-[#2C5A4D] hover:text-[#2C5A4D]"
-            >
-              Read docs
-            </NuxtLink>
-          </div>
-        </div>
+          <h1 class="mt-6 text-[clamp(36px,9vw,48px)] leading-[1.02] font-extrabold tracking-[-0.05em] sm:text-[clamp(46px,6.5vw,58px)] min-[1001px]:text-[64px]">
+            Everything a household needs, <span class="text-[#2C5A4D]">explained simply.</span>
+          </h1>
 
-        <!-- Quick Jump Navigation Pills -->
-        <div class="mt-10 flex flex-wrap gap-2">
-          <a
-            v-for="feature in features"
-            :key="feature.id"
-            :href="`#feature-${feature.num}`"
-            class="inline-flex items-center gap-2 rounded-full border border-[#E4E6E1] bg-white px-3.5 py-2 text-[13px] font-medium text-[#2B2F2D] no-underline transition-all hover:border-[#2C5A4D] hover:text-[#2C5A4D]"
-          >
-            <span class="font-['JetBrains_Mono',monospace] text-[11px] text-[#56635D]">{{ feature.num }}</span>
-            <span>{{ feature.shortLabel }}</span>
-          </a>
+          <p class="mt-5 max-w-[640px] text-[17px] leading-[1.6] text-[#56635D] sm:text-[19px]">
+            Kapih Expense Tracker brings shared family bills, personal spending, category budgets, weekly reports, and ledger filters into one calm Android app.
+          </p>
         </div>
       </div>
     </section>
@@ -552,16 +522,13 @@
 
           <div class="flex flex-wrap items-center gap-3">
             <NuxtLink
-              to="/pricing"
-              class="inline-flex h-12 items-center rounded-full bg-white px-6 text-[15px] font-semibold text-[#121815] no-underline transition-colors hover:bg-[#DCE8E2]"
+              to="/#pricing"
+              class="inline-flex h-12 items-center gap-2 rounded-full bg-white px-6 text-[15px] font-semibold text-[#121815] no-underline transition-colors hover:bg-[#DCE8E2]"
             >
-              View pricing
-            </NuxtLink>
-            <NuxtLink
-              to="/docs"
-              class="inline-flex h-12 items-center rounded-full border border-white/20 bg-white/10 px-6 text-[15px] font-semibold text-white no-underline transition-colors hover:bg-white/18"
-            >
-              Read docs
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
+              </svg>
+              <span>Download on Google Play</span>
             </NuxtLink>
           </div>
         </div>

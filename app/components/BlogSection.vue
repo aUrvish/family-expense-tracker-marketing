@@ -47,48 +47,14 @@
           class="group box-border flex flex-col justify-between rounded-[28px] border border-[#E4E6E1] bg-[#F7F7F4] p-4 transition-all hover:border-[#C7CEC9] hover:bg-white hover:shadow-[0_16px_40px_rgba(18,24,21,0.08)]"
         >
           <div>
-            <!-- Visual Cover Header -->
-            <div
-              class="relative flex h-44 w-full flex-col justify-between overflow-hidden rounded-[20px] p-4"
-              :class="post.coverBg"
-            >
-              <span class="w-fit rounded-full bg-white/95 px-3 py-1 font-['JetBrains_Mono',monospace] text-[11px] font-medium tracking-[0.06em] text-[#2C5A4D] uppercase">
-                {{ post.category }}
-              </span>
-
-              <!-- Minimal In-Card UI Preview -->
-              <div
-                v-if="post.id === 1"
-                class="rounded-[14px] bg-white/90 p-3 shadow-2xs"
+            <!-- Editorial Cover Image -->
+            <div class="aspect-[16/9] w-full overflow-hidden rounded-[20px] bg-[#DCE8E0]">
+              <img
+                :src="post.coverImage"
+                :alt="post.title"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                loading="lazy"
               >
-                <div class="flex justify-between text-[11px] font-semibold text-[#121815]">
-                  <span>Groceries limit</span>
-                  <span class="text-[#2C5A4D]">62%</span>
-                </div>
-                <div class="mt-1.5 h-1.5 rounded-full bg-[#E9EBE6]">
-                  <div class="h-full w-[62%] rounded-full bg-[#2C5A4D]" />
-                </div>
-              </div>
-
-              <div
-                v-else-if="post.id === 2"
-                class="flex items-center justify-between rounded-[14px] bg-white/90 px-3 py-2.5 shadow-2xs"
-              >
-                <div class="flex pl-2">
-                  <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#DCE8E2] text-[11px] font-semibold text-[#121815]">A</span>
-                  <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#DDE3F3] text-[11px] font-semibold text-[#121815]">R</span>
-                  <span class="-ml-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-[#F6E8CC] text-[11px] font-semibold text-[#121815]">M</span>
-                </div>
-                <span class="font-['JetBrains_Mono',monospace] text-[11px] font-medium text-[#2C5A4D]">₹13,650</span>
-              </div>
-
-              <div
-                v-else
-                class="flex gap-1.5 rounded-[14px] bg-white/90 p-1.5 shadow-2xs"
-              >
-                <span class="flex-1 rounded-[10px] bg-[#2C5A4D] py-1.5 text-center text-[11px] font-semibold text-white">Household</span>
-                <span class="flex-1 rounded-[10px] py-1.5 text-center text-[11px] font-semibold text-[#56635D]">Personal</span>
-              </div>
             </div>
 
             <!-- Copy -->

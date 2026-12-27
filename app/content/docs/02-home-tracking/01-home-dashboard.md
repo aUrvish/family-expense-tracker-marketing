@@ -13,7 +13,7 @@ When Household is selected on Home, you see:
 
 - **Header & Bell:** Your greeting ("Welcome, ..."), your active family name, and the notification bell icon on the top right.
 - **Monthly Spend Card:** Shows "Household spend · <Month>", total spent, "Tap to set budgets", + Add, and Monthly report.
-- **Credit & Debit:** Quick preview of "You will get" and "You will give" with other people. Tap "View details >" to open the full list.
+- **Lent & Borrowed:** Quick preview of "You will get" and "You will give" inside the main balance card on Home. Tap either tile—or go to **Manage → Money → Credit & Debit records**—to open the full list.
 - **Household, by member:** Shows how much each family member spent this month (tap "See all" for more).
 - **Recent household:** Latest entries with category icon, note, who added it, date, and amount.
 

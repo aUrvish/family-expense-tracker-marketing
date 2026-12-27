@@ -1,6 +1,6 @@
 <template>
   <header class="bg-[#F4F4F1] font-['Inter',system-ui,sans-serif] leading-[normal]">
-    <div class="mx-auto box-border flex max-w-[1280px] items-center justify-between gap-4 px-5 py-5 sm:gap-6 sm:px-8 sm:py-6 min-[1001px]:px-10 min-[1001px]:py-7">
+    <div class="mx-auto box-border flex max-w-[1280px] items-center justify-between gap-4 px-5 py-3 sm:gap-6 sm:px-8 sm:py-3.5 min-[1001px]:px-10 min-[1001px]:py-4">
       <!-- Brand -->
       <NuxtLink
         to="/"
@@ -31,7 +31,7 @@
       <!-- CTA + Mobile Menu Toggle -->
       <div class="flex items-center gap-2.5 sm:gap-3">
         <NuxtLink
-          to="/pricing"
+          to="/#pricing"
           class="inline-flex h-11 items-center gap-2.5 rounded-full bg-[#2C5A4D] pr-5 pl-4 text-white no-underline transition-colors hover:bg-[#23493E] sm:h-12 sm:pr-[22px] sm:pl-[18px]"
         >
           <svg
@@ -94,7 +94,7 @@ const mobileMenuOpen = ref(false)
 const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'Features', href: '/features' },
-  { label: 'Pricing', href: '/pricing' },
+  { label: 'Pricing', href: '/#pricing' },
   { label: 'Docs', href: '/docs' },
   { label: 'Blog', href: '/blog' }
 ]

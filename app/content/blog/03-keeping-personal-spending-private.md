@@ -3,6 +3,7 @@ id: 3
 slug: keeping-personal-spending-private
 category: Privacy
 coverBg: bg-[#D6E3DC]
+coverImage: /images/blog/personal-privacy.jpg
 readTime: 3 min read
 title: Why keeping personal spending private makes family budgets work
 summary: Share rent, groceries, and bills with your household while keeping personal gifts and savings just for you.

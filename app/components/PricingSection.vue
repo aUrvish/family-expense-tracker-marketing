@@ -195,7 +195,6 @@ const plans = [
       // TODO: Re-enable Custom categories when ready on roadmap.
       // { text: 'No custom categories', included: false },
       { text: 'Credit & Debit ledger', included: true },
-      { text: 'Up to 2 families as owner · join multiple as member', included: true },
       { text: 'Expense & budget alerts', included: true },
       { text: 'Store up to 90 days ledger history', included: true }
     ]
@@ -218,7 +217,6 @@ const plans = [
       // TODO: Re-enable Custom categories when ready on roadmap.
       // { text: 'Up to 10 custom categories', included: true },
       { text: 'Credit & Debit ledger', included: true },
-      { text: 'Up to 5 families as owner · join multiple as member', included: true },
       { text: 'Expense & budget alerts', included: true },
       { text: 'Store up to 1 year ledger history', included: true }
     ]
@@ -241,7 +239,6 @@ const plans = [
       // TODO: Re-enable Custom categories when ready on roadmap.
       // { text: 'Unlimited custom categories', included: true },
       { text: 'Credit & Debit ledger', included: true },
-      { text: 'Unlimited families as owner · join multiple as member', included: true },
       { text: 'Expense & budget alerts', included: true },
       { text: 'Store up to 5 years ledger history', included: true }
     ]

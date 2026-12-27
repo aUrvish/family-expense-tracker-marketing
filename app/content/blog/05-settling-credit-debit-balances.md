@@ -3,6 +3,7 @@ id: 5
 slug: settling-credit-debit-balances
 category: Families
 coverBg: bg-[#D9E6DE]
+coverImage: /images/blog/credit-debit-balances.jpg
 readTime: 3 min read
 title: Settling Credit & Debit balances cleanly with relatives and neighbors
 summary: Track what you lent and borrowed in one shared ledger so small favors and split purchases stay clear.

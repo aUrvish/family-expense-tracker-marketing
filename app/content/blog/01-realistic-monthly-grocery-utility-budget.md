@@ -3,6 +3,7 @@ id: 1
 slug: realistic-monthly-grocery-utility-budget
 category: Budgeting
 coverBg: bg-[#DCE8E0]
+coverImage: /images/blog/budgeting-grocery.jpg
 readTime: 4 min read
 title: How to set a realistic monthly grocery & utility budget
 summary: A simple 3-step method to review past bills, set calm category limits, and avoid mid-month surprises.

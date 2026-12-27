@@ -16,6 +16,6 @@ On the Home screen, the Credit & Debit card shows two simple boxes:
 
 ## How to add a record {#add-credit-debit}
 
-Tap "View details >" on the Home card—or go to Manage → Money → Credit & Debit records—to open the Credit & Debit screen.
+Tap the **Lent** or **Borrowed** tile on the Home balance card—or go to **Manage → Money → Credit & Debit records**—to open the Credit & Debit screen.
 
 Tap + Add on the top right to record money lent or borrowed.

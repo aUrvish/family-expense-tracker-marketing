@@ -20,20 +20,8 @@
           </p>
 
           <div class="mt-6">
-            <div class="font-['JetBrains_Mono',monospace] text-[11px] tracking-[0.14em] text-white/50 uppercase">
-              Support
-            </div>
-            <a
-              href="mailto:support@kapihexpence.com"
-              class="mt-1.5 inline-block text-[15px] font-medium text-[#8FD6B8] no-underline transition-colors hover:text-white"
-            >
-              support@kapihexpence.com
-            </a>
-          </div>
-
-          <div class="mt-6">
             <NuxtLink
-              to="/pricing"
+              to="/#pricing"
               class="inline-flex h-12 items-center gap-[10px] rounded-full bg-[#2C5A4D] pr-[22px] pl-[18px] text-white no-underline transition-colors hover:bg-[#23493E]"
             >
               <svg
@@ -69,7 +57,7 @@
               </NuxtLink>
             </li>
             <li>
-              <NuxtLink to="/pricing" class="text-white/80 no-underline transition-colors hover:text-[#8FD6B8]">
+              <NuxtLink to="/#pricing" class="text-white/80 no-underline transition-colors hover:text-[#8FD6B8]">
                 Pricing
               </NuxtLink>
             </li>
@@ -86,7 +74,7 @@
           </ul>
         </div>
 
-        <!-- Legal & Compliance -->
+        <!-- Legal & Support -->
         <div class="min-[1001px]:col-span-4">
           <h3 class="font-['JetBrains_Mono',monospace] text-[12px] font-medium tracking-[0.14em] text-white/55 uppercase">
             Legal &amp; Compliance
@@ -108,6 +96,18 @@
               </NuxtLink>
             </li>
           </ul>
+
+          <div class="mt-7">
+            <h3 class="font-['JetBrains_Mono',monospace] text-[12px] font-medium tracking-[0.14em] text-white/55 uppercase">
+              Support
+            </h3>
+            <a
+              href="mailto:support@kapihexpence.com"
+              class="mt-2 inline-block text-[15px] font-medium text-[#8FD6B8] no-underline transition-colors hover:text-white"
+            >
+              support@kapihexpence.com
+            </a>
+          </div>
         </div>
       </div>
 

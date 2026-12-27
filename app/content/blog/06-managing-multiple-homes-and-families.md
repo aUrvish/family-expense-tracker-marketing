@@ -3,6 +3,7 @@ id: 6
 slug: managing-multiple-homes-and-families
 category: Privacy
 coverBg: bg-[#E8EEEA]
+coverImage: /images/blog/multiple-homes.jpg
 readTime: 3 min read
 title: Managing multiple homes with role-based family permissions
 summary: Switch between your own household and your parents’ ledger without mixing budgets or notifications.

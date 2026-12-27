@@ -3,6 +3,7 @@ id: 4
 slug: automating-rent-fees-monthly-bills
 category: Budgeting
 coverBg: bg-[#E3ECE6]
+coverImage: /images/blog/recurring-bills.jpg
 readTime: 4 min read
 title: Automating rent, school fees, and monthly bills without spreadsheets
 summary: How recurring transactions save hours every month and keep your upcoming household cash flow predictable.

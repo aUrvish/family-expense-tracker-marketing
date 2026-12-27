@@ -36,6 +36,7 @@ export interface BlogPost {
   slug: string
   category: string
   coverBg: string
+  coverImage: string
   readTime: string
   title: string
   summary: string
@@ -328,6 +329,7 @@ function loadBlogPosts(): BlogPost[] {
       slug: slugify(meta.slug || fileSlug),
       category: meta.category || 'Guides',
       coverBg: meta.coverBg || defaultCovers[index % defaultCovers.length]!,
+      coverImage: meta.coverImage || '/images/blog/budgeting-grocery.jpg',
       readTime: meta.readTime || estimateReadTime(sections),
       title: title || humanizeSlug(fileSlug),
       summary,

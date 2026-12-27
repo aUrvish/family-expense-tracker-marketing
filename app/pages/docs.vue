@@ -1,31 +1,25 @@
 <template>
-  <main class="border-t border-[#E6E8E2] bg-white font-['Inter',system-ui,sans-serif] leading-[normal] text-[#121815]">
-    <div class="flex w-full">
+  <main class="min-h-screen bg-white font-['Inter',system-ui,sans-serif] leading-[normal] text-[#121815]">
+    <div class="flex min-h-screen w-full">
       <!-- Left Navigation Sidebar (Desktop) -->
-      <aside class="hidden w-[264px] shrink-0 border-r border-[#EAECE7] bg-[#F7F7F4] lg:block">
-        <div class="sticky top-0 flex max-h-screen flex-col overflow-y-auto px-4 py-6">
-          <!-- Brand Header -->
-          <div class="mb-6 flex items-center justify-between">
-            <div class="flex items-center gap-2.5">
-              <div class="flex h-8 w-8 items-center justify-center rounded-[10px] bg-[#2C5A4D] text-white shadow-[0_2px_8px_rgba(44,90,77,0.22)]">
-                <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
-                </svg>
-              </div>
-              <div>
-                <p class="text-[14px] font-bold tracking-[-0.015em] text-[#121815]">Kapih Docs</p>
-                <p class="font-['JetBrains_Mono',monospace] text-[10px] uppercase tracking-[0.07em] text-[#66736D]">Knowledge Base</p>
-              </div>
-            </div>
-            <span class="rounded-full border border-[#D4E2DB] bg-[#EAF3EE] px-2 py-0.5 font-['JetBrains_Mono',monospace] text-[10px] font-medium text-[#2C5A4D]">
-              App
+      <aside class="hidden w-[272px] shrink-0 border-r border-[#EAECE7] bg-[#F7F7F4] lg:block">
+        <div class="sticky top-0 flex max-h-screen flex-col overflow-y-auto px-4 py-5">
+          <!-- Brand Logo in Sidebar -->
+          <NuxtLink
+            to="/"
+            class="mb-5 flex items-center gap-2.5 text-[#121815] no-underline"
+          >
+            <img src="/logo.svg" alt="Kapih Expense Tracker logo" class="h-9 w-9 shrink-0 object-contain">
+            <span class="flex flex-col leading-[1.05]">
+              <span class="text-[19px] font-extrabold tracking-[-0.03em] text-[#121815]">Kapih</span>
+              <span class="text-[11px] font-semibold tracking-[-0.01em] text-[#56635D]">Expense Tracker</span>
             </span>
-          </div>
+          </NuxtLink>
 
-          <!-- Sidebar Search Shortcut -->
+          <!-- Sidebar Search -->
           <button
             type="button"
-            class="mb-6 flex w-full items-center justify-between rounded-[10px] border border-[#E0E3DC] bg-white px-3 py-2 text-[12.5px] text-[#66736D] shadow-[0_1px_2px_rgba(18,24,21,0.03)] transition-all duration-150 hover:border-[#2C5A4D]/50 hover:text-[#121815]"
+            class="mb-6 flex w-full cursor-pointer items-center justify-between rounded-[10px] border border-[#E0E3DC] bg-white px-3 py-2 text-[12.5px] text-[#66736D] shadow-[0_1px_2px_rgba(18,24,21,0.03)] transition-all duration-150 hover:border-[#2C5A4D]/50 hover:text-[#121815]"
             @click="openSearch"
           >
             <span class="flex items-center gap-2">
@@ -33,7 +27,7 @@
                 <circle cx="11" cy="11" r="8" />
                 <path d="m21 21-4.3-4.3" />
               </svg>
-              <span>Quick search...</span>
+              <span>Search docs...</span>
             </span>
             <kbd class="rounded-[5px] border border-[#E6E8E2] bg-[#F7F7F4] px-1.5 py-0.5 font-['JetBrains_Mono',monospace] text-[9.5px] font-medium text-[#66736D]">
               ⌘K
@@ -95,23 +89,6 @@
               </div>
             </div>
           </nav>
-
-          <!-- Subtle Bottom Support Link -->
-          <div class="mt-6 border-t border-[#E6E8E2] pt-4">
-            <a
-              href="mailto:support@kapihexpence.com"
-              class="group flex items-center justify-between rounded-[10px] px-2.5 py-2 text-[12.5px] font-medium text-[#56635D] transition-colors hover:bg-[#ECEEE9]/80 hover:text-[#121815]"
-            >
-              <span class="flex items-center gap-2">
-                <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 text-[#2C5A4D]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
-                <span>Email support</span>
-              </span>
-              <span class="text-[#8E9A94] transition-transform duration-150 group-hover:translate-x-0.5">→</span>
-            </a>
-          </div>
         </div>
       </aside>
 
@@ -157,29 +134,29 @@
             </button>
           </div>
 
-          <!-- Top Right Quiet Links -->
-          <div class="hidden items-center gap-5 text-[13px] sm:flex">
-            <NuxtLink to="/features" class="font-medium text-[#56635D] transition-colors hover:text-[#2C5A4D]">
+          <!-- Top Right Docs Navigation -->
+          <div class="hidden items-center gap-6 text-[13.5px] sm:flex">
+            <NuxtLink to="/" class="font-medium text-[#56635D] no-underline transition-colors hover:text-[#2C5A4D]">
+              Home
+            </NuxtLink>
+            <NuxtLink to="/features" class="font-medium text-[#56635D] no-underline transition-colors hover:text-[#2C5A4D]">
               Features
             </NuxtLink>
-            <NuxtLink to="/pricing" class="font-medium text-[#56635D] transition-colors hover:text-[#2C5A4D]">
+            <NuxtLink to="/#pricing" class="font-medium text-[#56635D] no-underline transition-colors hover:text-[#2C5A4D]">
               Pricing
             </NuxtLink>
-            <NuxtLink to="/blog" class="font-medium text-[#56635D] transition-colors hover:text-[#2C5A4D]">
+            <NuxtLink to="/blog" class="font-medium text-[#56635D] no-underline transition-colors hover:text-[#2C5A4D]">
               Blog
             </NuxtLink>
-            <button
-              type="button"
-              class="inline-flex h-8 items-center gap-1.5 rounded-[8px] border border-[#E0E3DC] bg-[#F7F7F4] px-2.5 text-[12px] font-medium text-[#56635D] transition-colors hover:border-[#2C5A4D]/50 hover:text-[#121815]"
-              @click="openSearch"
+            <NuxtLink
+              to="/#pricing"
+              class="inline-flex h-9 items-center gap-2 rounded-full bg-[#2C5A4D] px-4 text-[12.5px] font-semibold text-white no-underline transition-colors hover:bg-[#23493E]"
             >
-              <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <circle cx="11" cy="11" r="8" />
-                <path d="m21 21-4.3-4.3" />
+              <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.63 2.63-9.95 5.667 7.32-8.297zm3.666-2.088l2.587 1.473c.796.453.796 1.663 0 2.116l-2.587 1.473-2.912-2.531 2.912-2.531zM7.53 2.646l9.95 5.667-2.63 2.63-7.32-8.297z" />
               </svg>
-              <span>Search</span>
-              <kbd class="ml-0.5 rounded bg-white px-1 py-0.5 font-['JetBrains_Mono',monospace] text-[9.5px] text-[#66736D]">Ctrl K</kbd>
-            </button>
+              <span>Google Play</span>
+            </NuxtLink>
           </div>
 
           <!-- Smooth Reading Progress Line -->
@@ -225,25 +202,11 @@
                   </p>
 
                   <!-- Subtle Meta Bar -->
-                  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-[#EAECE7] pb-5 text-[12.5px] text-[#66736D]">
-                    <span class="flex items-center gap-1.5">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 text-[#2C5A4D]" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <circle cx="12" cy="12" r="10" />
-                        <polyline points="12 6 12 12 16 14" />
-                      </svg>
-                      <span>{{ readTimeLabel }}</span>
-                    </span>
-                    <span class="flex items-center gap-1.5">
-                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 text-[#2C5A4D]" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
-                        <path d="M12 18h.01" />
-                      </svg>
-                      <span>Kapih Android App</span>
-                    </span>
+                  <div class="mt-4 flex items-center justify-end border-b border-[#EAECE7] pb-4 text-[12.5px]">
                     <button
                       v-if="activeArticle.id === 'introduction'"
                       type="button"
-                      class="ml-auto inline-flex items-center gap-1 font-semibold text-[#2C5A4D] transition-colors hover:text-[#121815]"
+                      class="inline-flex cursor-pointer items-center gap-1 font-semibold text-[#2C5A4D] transition-colors hover:text-[#121815]"
                       @click="selectArticle('quick-start')"
                     >
                       <span>Start with Quick Guide</span>
@@ -388,43 +351,8 @@
                     </section>
                   </div>
 
-                  <!-- Helpful Feedback Strip -->
-                  <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#EAECE7] pt-6">
-                    <div class="flex items-center gap-3">
-                      <span class="text-[13px] font-medium text-[#56635D]">Was this guide helpful?</span>
-                      <div v-if="!feedbackGiven" class="flex items-center gap-1.5">
-                        <button
-                          type="button"
-                          class="rounded-full border border-[#DDE1DA] bg-white px-3 py-1 text-[12px] font-medium text-[#121815] transition-all duration-150 hover:border-[#2C5A4D] hover:bg-[#E6F1EC] hover:text-[#1B4A3C]"
-                          @click="giveFeedback('yes')"
-                        >
-                          Yes
-                        </button>
-                        <button
-                          type="button"
-                          class="rounded-full border border-[#DDE1DA] bg-white px-3 py-1 text-[12px] font-medium text-[#56635D] transition-all duration-150 hover:border-[#121815] hover:text-[#121815]"
-                          @click="giveFeedback('no')"
-                        >
-                          No
-                        </button>
-                      </div>
-                      <span v-else class="text-[12.5px] font-medium text-[#2C5A4D]">
-                        Thanks for your feedback!
-                      </span>
-                    </div>
-
-                    <a
-                      href="https://play.google.com/store/apps/details?id=com.kapihexpense.tracker"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="text-[12.5px] font-semibold text-[#2C5A4D] transition-colors hover:text-[#121815]"
-                    >
-                      Get Kapih on Google Play →
-                    </a>
-                  </div>
-
                   <!-- Previous / Next Page Navigation -->
-                  <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div class="mt-8 grid grid-cols-1 gap-4 border-t border-[#EAECE7] pt-6 sm:grid-cols-2">
                     <div>
                       <button
                         v-if="prevArticle"
@@ -489,6 +417,34 @@
             </div>
           </aside>
         </div>
+
+        <!-- Docs Main Area Footer (does not overlap sidebar) -->
+        <footer class="border-t border-[#EAECE7] bg-[#FAFBF9] text-[13px] text-[#56635D]">
+          <div class="flex flex-col items-center justify-between gap-4 px-5 py-5 sm:flex-row sm:px-8 lg:px-10">
+            <p>© {{ new Date().getFullYear() }} Kapih Expense Tracker</p>
+
+            <div class="flex flex-wrap items-center justify-center gap-5">
+              <NuxtLink to="/privacy-policy" class="no-underline transition-colors hover:text-[#121815]">
+                Privacy
+              </NuxtLink>
+              <NuxtLink to="/terms-and-conditions" class="no-underline transition-colors hover:text-[#121815]">
+                Terms
+              </NuxtLink>
+              <NuxtLink to="/gdpr" class="no-underline transition-colors hover:text-[#121815]">
+                GDPR
+              </NuxtLink>
+            </div>
+
+            <button
+              type="button"
+              class="inline-flex cursor-pointer items-center gap-1.5 font-medium text-[#2C5A4D] transition-colors hover:text-[#121815]"
+              @click="scrollToTop"
+            >
+              <span>Back to top</span>
+              <span aria-hidden="true">↑</span>
+            </button>
+          </div>
+        </footer>
       </div>
     </div>
 
@@ -660,6 +616,10 @@
 import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import { loadDocGroups, renderInlineMarkdown } from '~/utils/docsMarkdown'
 
+definePageMeta({
+  layout: 'docs'
+})
+
 useSeoMeta({
   title: 'Docs & Knowledge Base — Kapih Expense Tracker',
   description:
@@ -743,6 +703,12 @@ const toggleGroup = (groupId: string) => {
     expandedGroups.value = expandedGroups.value.filter((id) => id !== groupId)
   } else {
     expandedGroups.value = [...expandedGroups.value, groupId]
+  }
+}
+
+const scrollToTop = () => {
+  if (typeof window !== 'undefined') {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 }
 
