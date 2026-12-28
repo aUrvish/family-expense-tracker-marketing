@@ -29,7 +29,7 @@
             <h2 class="text-base font-bold text-ink">3. Submitting a GDPR request</h2>
             <p class="mt-2">
               You can exercise your rights directly in the app settings or by emailing our support team at
-              <a href="mailto:support@kapihexpence.com" class="font-semibold text-forest underline">support@kapihexpence.com</a>.
+              <a href="mailto:ajmandaliya290@gmail.com" class="font-semibold text-forest underline">ajmandaliya290@gmail.com</a>.
               We respond to all verified data requests within 30 days.
             </p>
           </section>

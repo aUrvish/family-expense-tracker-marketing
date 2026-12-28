@@ -181,6 +181,15 @@
             </p>
           </section>
 
+          <!-- Section 13 -->
+          <section class="pt-7">
+            <h2 class="text-base font-bold text-ink">13. Contact Us</h2>
+            <p class="mt-2">
+              If you have any questions about these Terms of Service, please contact us at
+              <a href="mailto:ajmandaliya290@gmail.com" class="font-semibold text-forest underline decoration-forest/30 underline-offset-4 hover:text-forest-hover">ajmandaliya290@gmail.com</a>.
+            </p>
+          </section>
+
         </div>
       </article>
     </div>

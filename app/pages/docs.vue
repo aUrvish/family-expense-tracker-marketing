@@ -64,7 +64,7 @@
         <h2 class="text-base font-bold text-ink">Need help from our team?</h2>
         <p class="mt-1.5 text-sm text-ink-muted">
           Check the <NuxtLink to="/#faq" class="font-semibold text-forest underline">FAQ section</NuxtLink> or email us anytime at
-          <a href="mailto:support@kapihexpence.com" class="font-semibold text-forest underline">support@kapihexpence.com</a>.
+          <a href="mailto:ajmandaliya290@gmail.com" class="font-semibold text-forest underline">ajmandaliya290@gmail.com</a>.
         </p>
       </div>
     </div>

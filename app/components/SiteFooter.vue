@@ -16,10 +16,10 @@
           <div class="mt-4 flex items-center gap-2 text-sm">
             <span class="font-semibold text-ink">Support:</span>
             <a
-              href="mailto:support@kapihexpence.com"
+              href="mailto:ajmandaliya290@gmail.com"
               class="font-medium text-forest underline decoration-forest/30 underline-offset-4 transition-colors hover:text-forest-hover"
             >
-              support@kapihexpence.com
+              ajmandaliya290@gmail.com
             </a>
           </div>
 
