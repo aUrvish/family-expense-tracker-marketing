@@ -6,34 +6,34 @@ coverBg: bg-[#DCE8E0]
 coverImage: /images/blog/budgeting-grocery.jpg
 readTime: 4 min read
 title: How to set a realistic monthly grocery & utility budget
-summary: A simple 3-step method to review past bills, set calm category limits, and avoid mid-month surprises.
+summary: Look at what your home actually spent last month, set sensible category limits, and stop getting surprised halfway through.
 date: Nov 28, 2026
 author: Kapih Team
 takeaways:
-  - Use last month’s real spend percentages instead of guessing a number.
-  - Leave a small 10% buffer for seasonal grocery and utility fluctuations.
-  - Enable Budget alerts so everyone gets a calm heads-up before limits are crossed.
+  - Check last month's real category numbers in Reports before picking a budget.
+  - Keep a small buffer for weeks when grocery prices or bills run a bit higher.
+  - Turn on Budget alerts in Manage so you hear about it before a category runs over.
 ---
 
-## 1. Review last month’s actual spending {#review-baseline}
+## 1. Check what you actually spent last month {#review-baseline}
 
-Start by checking your last full month in the Reports tab under By category. Seeing exact percentages—like Medical at 67% or Grocery at 17%—gives you a realistic baseline instead of guessing.
+Most budgets fail on day one because the number was a guess. Open the Reports tab and scroll to By category to see where your money really went last month. Even seeing simple shares like Medical at 67%, Grocery at 17%, and Food at 10% tells you right away what needs attention.
 
-Look at both your Household total and the Week 1–Week 4 bars. Many households discover that spending spikes early in the month when bulk groceries and monthly bills hit at the same time.
+Take a quick look at the Week 1 to Week 4 bars too. Lots of families notice almost all their spending lands in the first half of the month when bulk groceries and monthly bills hit together.
 
-## 2. Set category limits with a small buffer {#set-category-limits}
+## 2. Set simple category limits with a small buffer {#set-category-limits}
 
-Next, tap your Household spend card on Home to set category limits with a small 10% buffer for seasonal price swings.
+On the Home screen, tap "Tap to set budgets" on the green Household spend card (or head to Manage → Budgets). Give each everyday category a realistic monthly number, plus a little breathing room for price jumps or an extra guest dinner.
 
-Keep your categories simple so the whole family remembers where each bill belongs:
+Stick to categories everyone in the house immediately understands:
 
-- **Grocery:** Weekly vegetables, staples, dairy, and supermarket runs.
+- **Grocery:** Vegetables, staples, milk, and supermarket runs like Dmart.
 - **Bills:** Electricity, water, gas, mobile recharge, and home Wi-Fi.
-- **Food:** Takeout, dining out, and weekend snacks.
-- **Medical:** Pharmacy visits, routine checkups, and household medicines.
+- **Food:** Eating out, takeout, and evening snacks.
+- **Medical:** Pharmacy bills, checkups, and regular medicines.
 
-## 3. Turn on calm early alerts {#enable-budget-alerts}
+## 3. Switch on Budget alerts {#enable-budget-alerts}
 
-Finally, turn on Budget alerts under Manage → Notifications so your household gets an early heads-up when a category reaches ~85% instead of finding out after the month ends.
+Nobody wants to check a budget app every night. Go to Manage → Notifications and switch on Budget alerts. When a category starts getting close to the limit you set, your phone lets you know early enough to slow down.
 
-> **Tip:** A budget is a guide, not a punishment. Review it once at the end of the month and adjust calmly for the next cycle.
+> **Tip:** Your first month's budget doesn't have to be exact. Check it once at month-end, tweak any number that felt too tight, and carry on.

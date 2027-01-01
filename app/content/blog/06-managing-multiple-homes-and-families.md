@@ -5,31 +5,31 @@ category: Privacy
 coverBg: bg-[#E8EEEA]
 coverImage: /images/blog/multiple-homes.jpg
 readTime: 3 min read
-title: Managing multiple homes with role-based family permissions
-summary: Switch between your own household and your parents’ ledger without mixing budgets or notifications.
+title: Managing more than one family without mixing up budgets
+summary: Keep your own home and your parents' or roommates' expenses in separate family workspaces and switch in one tap.
 date: Oct 14, 2026
 author: Kapih Team
 takeaways:
-  - Each family keeps its own separate ledger, members, and budgets.
-  - Create a new family with + Add family or join using an invite code.
-  - Tap any family card in My families to switch active workspaces instantly.
+  - Each family keeps its own members, transactions, and budgets separate.
+  - Use + Add family to create a new group, or join one with I have an invite code.
+  - Tap any card inside My families to switch which household is Active.
 ---
 
-## Why one ledger is rarely enough {#separate-households}
+## Why one list gets messy fast {#separate-households}
 
-Many people manage their own home while also helping parents or sharing expenses with roommates.
+Plenty of people track bills for their own home while also helping out with their parents' expenses or splitting rent with roommates.
 
-Mixing all of those bills inside a single monthly list quickly makes reports and member totals confusing.
+Putting all of that into one single ledger makes monthly reports confusing and hard to read.
 
-## Create or join separate families {#create-or-join}
+## Create a new family or join one {#create-or-join}
 
-In Manage → Families, open My families to create a separate family or join one with an invite code—each with its own ledger, members, and budgets.
+Go to Manage → Families to open My families. You'll see every household you belong to, along with how many members are in each one.
 
-- **+ Add family:** Start a fresh household group in seconds.
-- **I have an invite code:** Join another existing family safely using their invite code.
+- **+ Add family:** Set up a fresh family workspace for a separate household.
+- **I have an invite code:** Join an existing family right away using the code someone shared with you.
 
-## Switch workspaces in one tap {#switch-workspaces}
+## Switch in a single tap {#switch-workspaces}
 
-Tap any family card to switch your active workspace in one tap.
+Just tap any family card in My families to switch your active view. Your Home dashboard, Ledger, Reports, and Manage screen all update to that household immediately.
 
-> **Tip:** Your current workspace always displays a clear Active badge on My families so you always know which home you are logging into.
+> **Tip:** Look for the Active badge inside My families whenever you want to double-check which household you're currently logging into.
