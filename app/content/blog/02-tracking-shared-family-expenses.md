@@ -6,31 +6,31 @@ coverBg: bg-[#E7EDE8]
 coverImage: /images/blog/shared-family-expenses.jpg
 readTime: 3 min read
 title: Tracking shared expenses across parents, partners & joint homes
-summary: Keep daily UPI and cash entries transparent so everyone knows what was spent and what needs settling.
+summary: Log everyday UPI and cash spends in one shared place so everyone sees what was bought without chasing screenshots.
 date: Nov 19, 2026
 author: Kapih Team
 takeaways:
-  - Log daily UPI and cash purchases right after paying while the amount is fresh.
-  - Choose Household under Who can see this so member totals stay up to date.
-  - Use Ledger → Filters → Added by to check any single member’s monthly spend.
+  - Add small UPI and cash expenses right after paying so nothing slips your mind.
+  - Keep Who can see this set to Household so member totals update on their own.
+  - Use Ledger → Filters → Added by whenever you want to check one person's entries.
 ---
 
-## Why small daily entries get lost {#why-shared-logs-drift}
+## Why small daily spends get forgotten {#why-shared-logs-drift}
 
-When multiple people buy groceries, pay utility bills, or handle home maintenance via UPI and Cash, small amounts quickly become hard to recall.
+In a busy house, someone buys vegetables on UPI, someone pays cash for snacks, and someone else picks up medicine on the way home. By Friday, nobody remembers the small amounts or who paid for what.
 
-Instead of forwarding screenshots in a family chat group, logging them into one shared ledger takes only a few seconds and keeps every bill searchable.
+Sending payment screenshots into a family chat group helps for a day, then they get buried under memes and good-morning messages. Putting them in one shared ledger keeps everything easy to find later.
 
-## Keep shared totals updated automatically {#log-as-household}
+## Keep household totals updated as you go {#log-as-household}
 
-Logging each payment in seconds—and choosing Household under Who can see this—puts it straight into the shared family feed and updates Household, by member automatically.
+When you log an entry with the + button and leave Who can see this on Household, everyone in your active family can see it, and the Household, by member strip on Home updates right away.
 
-- **Paid with:** Tag UPI, Cash, Credit Card, Debit Card, or Bank Transfer so you always know how a bill was paid.
-- **Note (optional):** Add a quick cue like "Dmart" or "Weekly vegetables" for effortless searching later.
-- **Family spend alerts:** Toggle alerts under Manage → Notifications to stay informed when someone adds a household entry.
+- **Paid with:** Tap UPI, Cash, Credit Card, Debit Card, or Bank Transfer so you know how the bill was paid.
+- **Note (optional):** Drop a quick hint like "Dmart" or "Weekly vegetables" so it's easy to spot when you scroll.
+- **Family spend alerts:** Turn this on in Manage → Notifications to notify your device whenever a family member logs an expense.
 
-## Review individual contributions anytime {#review-by-member}
+## Check who added what at month-end {#review-by-member}
 
-Use Ledger → Filters → Added by whenever you want to review one member’s contributions for the month.
+Whenever you want to look at just one person's spending, open Ledger, tap the filter icon, and pick them under Added by.
 
-> **Tip:** Combine Added by with Date → Month or Date range when settling shared home expenses at month-end.
+> **Tip:** Pair Added by with Date (Month or Date range) inside Filters and tap Show transactions to pull up an exact list before settling up.

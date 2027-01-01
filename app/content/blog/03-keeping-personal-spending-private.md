@@ -6,31 +6,31 @@ coverBg: bg-[#D6E3DC]
 coverImage: /images/blog/personal-privacy.jpg
 readTime: 3 min read
 title: Why keeping personal spending private makes family budgets work
-summary: Share rent, groceries, and bills with your household while keeping personal gifts and savings just for you.
+summary: Share groceries, bills, and home costs with your family while keeping your own spending strictly to yourself.
 date: Nov 10, 2026
 author: Kapih Team
 takeaways:
-  - Financial privacy reduces friction and helps families track consistently.
-  - Personal entries stay completely hidden from household totals and alerts.
-  - Toggle between Household and Personal instantly on both Home and Reports.
+  - A little privacy makes it much easier for everyone to keep logging every day.
+  - Personal entries stay hidden from family members and out of household totals.
+  - Switch between Household and Personal in one tap on Home and Reports.
 ---
 
-## Why privacy helps budgets last {#trust-over-micromanaging}
+## Why sharing everything can backfire {#trust-over-micromanaging}
 
-Shared budgets break down when people feel every coffee or surprise gift is under scrutiny. Privacy helps households stick with tracking long-term.
+Most families stop using expense trackers when every cup of tea, hobby purchase, or birthday gift feels like it has to be explained. If people feel watched, they simply stop logging.
 
-Separating shared bills from personal discretionary purchases keeps everyone focused on the family goals that actually matter.
+Keeping shared home bills open and personal spending private takes that awkwardness away, so everyone sticks with the habit.
 
 ## How Personal mode works in Kapih {#how-personal-works}
 
-In Kapih Expense Tracker, toggling Personal on Add transaction marks the entry visible only to you and leaves it completely out of household totals and family alerts.
+While adding a transaction, tap Personal under Who can see this. It saves as "Only you" and never counts toward your family's household total.
 
-- **Hidden from your family:** Your Personal card clearly confirms that no other member can see those entries.
-- **Separate reports:** Personal spending never mixes into Household Week 1–4 or By category charts.
-- **One app, two views:** No need to juggle a second expense tracker just for private spending.
+- **Hidden from your family:** Your Personal spend card clearly says "Hidden from your family", so there's no confusion about who can see it.
+- **Separate reports:** Switching Reports to Personal shows only your own spending, separate from the family's Week 1 to Week 4 and By category charts.
+- **One app instead of two:** You don't need a separate notebook or second app just to track private expenses.
 
-## Switch anytime with one tap {#switching-views}
+## Switch views whenever you like {#switching-views}
 
-Switch between Household and Personal anytime on both the Home dashboard and the Reports screen.
+Both the Home tab and the Reports tab have a simple Household / Personal toggle right at the top. One tap takes you between the family picture and your own.
 
-> **Tip:** Use Personal for surprise gifts, hobbies, or personal savings while keeping shared home bills inside Household.
+> **Tip:** Put surprise gifts, personal outings, or side purchases under Personal, and keep shared home costs under Household.
